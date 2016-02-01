@@ -126,21 +126,20 @@ y_parentHeight:           yph
 x_childrenWidth:          xcw
 y_childrenHeight:         ych
 ```
-# UPDATED TO THIS POINT (2016-02-01)
 
 ### childrenLayout and inFlow Properties
 
 In addition to the **layout** property, there are two other important layout-related properties:
 
-* **childrenLayout**: options: ["area", "flow", "flowRight", "flowCenter"], default: "area"
+* **childrenLayout**: options: ["flow", "column", "row"], default: null
 * **inFlow**: options: [true, false], default: true
 
-If an element's **childrenLayout** is set to one of the **"flow"** options then all of its children with **inFlow** == true will have their locations set by flowing them much like how text flows.
+If an element's **childrenLayout** is set to one of the **"flow"** options then all of its children with **inFlow** == true will have their locations set by flex and flow layouts.
 
 Children with **inFlow** == false are laid out the same regardless if the parent element's **childrenLayout** is "flow" or not.
 
-### Deprecations
+### To Cover:
 
-   # the new padding and margin properties make these obsolete
-   layout: withinMargin: 10
-   layout: within: (sub-layout options)
+Some more props that effect layout:
+* margin
+* padding
