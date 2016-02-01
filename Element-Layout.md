@@ -71,7 +71,7 @@ size: 123         # x = y = 123
 #### Dynamic Layout as a Function
 
 ```coffeescript
-(ps, cs) -> Point:
+(ps, cs) -> Point or Number
 ```
 
 Layout is an abitrary function based on ps (parent-size) and cs (children-size) returning a point.
@@ -84,7 +84,7 @@ Why? Otherwise you are creating new points each time the function is called.
 # NOTE: there are additional aliases listed below
 
 # layoutX = x if isFunction x
-x:         (ps, cs) -> number
+x:         (ps, cs) -> Number
 
 # layoutX is the sum of:
 x:         k # -> k
@@ -95,7 +95,7 @@ ps:        k # -> k * ps.w
 cs:        k # -> k * cs.w
 
 # layoutY = y if isFunction y
-y:         (ps, cs) -> number
+y:         (ps, cs) -> Number
 
 # layoutY is the sum of:
 y:         k # -> k
