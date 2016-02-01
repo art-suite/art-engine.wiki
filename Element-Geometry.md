@@ -27,7 +27,7 @@ Two other properties are effected by the **axis**.
 
 Both **scale** and **angle** perform their transforms centered on the element's **axis**:
 
-![](https://github.com/Imikimi-LLC/oz/blob/master/artenginejs/documentation/diagrams/scale_angle_axis.png)
+![](https://raw.githubusercontent.com/wiki/Imikimi-LLC/art-engine/diagrams/scale_angle_axis.png)
 
 ### elementToParentMatrix - The REAL Geometry Story
 
