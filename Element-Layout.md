@@ -84,8 +84,6 @@ Why? Otherwise you are creating new points each time the function is called.
 #### Dynamic Layout expressed as an options object
 
 ```coffeescript
-# NOTE: there are additional aliases listed below
-
 # layoutX = x if isFunction x
 x:         (ps, cs) -> Number
 
@@ -107,10 +105,8 @@ ych:       k # -> k * cs.h
 plus:      k # -> k
 ps:        k # -> k * ps.h
 cs:        k # -> k * cs.h
-```
 
-#### Layout Option Aliases
-```coffeescript
+# Aliases
 w:                        x
 h:                        y
 wpw:                      xpw
