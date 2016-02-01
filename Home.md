@@ -1,10 +1,10 @@
 ### ArtEngine TOC
 
-* [[ArtEngine Element Geometry]]
-* [[ArtEngine Element Layout]]
-* [[ArtEngine Element]]
-* [[ArtEngine Elements]]
-* [[ArtEngine Dev Tools]]
+* [[Element Geometry]]
+* [[Element Layout]]
+* [[Element]]
+* [[Elements]]
+* [[Dev Tools]]
 
 # Why ArtEngine?
 

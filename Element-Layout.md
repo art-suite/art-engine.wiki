@@ -1,6 +1,6 @@
 ### Before you continue!
 
-Be sure to read and understand [[ArtEngine Element Geometry]].
+Be sure to read and understand [[Element Geometry]].
 
 ### TODO
 
@@ -8,7 +8,7 @@ This page needs diagrams! But the basics are here.
 
 ### Definition: Layout
 
-* **Geometry**: Each element's geometry has a set of current values - its "current geometry." 
+* **Geometry**: Each element's geometry has a set of current values - its "current geometry."
 * **Layout**: An element's layout describes how its geometry should be computed, and updated based on its parent's **size** and the combined size of its children.
 
 ### Layout Property Examples
@@ -69,22 +69,22 @@ Element
     primary options:
       x, xw, xh:
         location.x = x + xw * parent.size.w + xh * parent.size.h
-    
+
       y, yh, yw:
         location.y = y + yh * parent.size.h + yw * parent.size.w
-    
+
       w, ww, wh, wcw, wch:
         size.w =
           w +
           ww * parent.size.w   + wh  * parent.size.h +
           wcw * childrenSize.w + wch * childrenSize.h
-    
+
       h, hw, hh, hcw, hch
         size.h =
           h +
           hh * parent.size.h   + hw  * parent.size.w +
           hch * childrenSize.h + hcw * childrenSize.w
-    
+
     pair-wise shortcuts:
       # v is converted into a point: v = point v
       # v can be a number or a point value
@@ -97,7 +97,7 @@ Element
     sublayout options:
       These options each describe a layout used as a sub-part of the primary layout's calculations.
       All layout options apply, even recursively.
-    
+
       max
              # sublayout: all layout options apply
              # specifies a maximum layout
@@ -109,7 +109,7 @@ Element
 
 ### childrenLayout and inFlow Properties
 
-In addition to the **layout** property, there are two other important layout-related properties: 
+In addition to the **layout** property, there are two other important layout-related properties:
 
 * **childrenLayout**: options: ["area", "flow", "flowRight", "flowCenter"], default: "area"
 * **inFlow**: options: [true, false], default: true

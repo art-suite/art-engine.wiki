@@ -1,4 +1,4 @@
-# Art 
+# Art
 
 ### Art Namespace Global Binding
 
@@ -92,9 +92,9 @@ The CanvasElement is always the root of the AIM tree. From there you can use Ele
  => [...] // all Elements in the tree
 ```
 
-@find searches the entire tree and does a simple string or regex match on the element's "@pathStringWithNames". pathStringWithNames for an element contains the element's full classname and its @name/key property prepended with its parent's pathStringWithNames. This allows you to find elements based on their location in the AIM. 
+@find searches the entire tree and does a simple string or regex match on the element's "@pathStringWithNames". pathStringWithNames for an element contains the element's full classname and its @name/key property prepended with its parent's pathStringWithNames. This allows you to find elements based on their location in the AIM.
 
-Example: 
+Example:
 
 ```javascript
 > Art.activeCanvasElements[0].find(/button.*Text/)[1].pathStringWithNames
@@ -169,7 +169,7 @@ Why support both "getCompositeMode()" and "compositeMode"? The former is far fas
 
 ### Inspecting an Element
 
-Some useful methods for inspecting an element. 
+Some useful methods for inspecting an element.
 
 ```coffeescript
 element.props         # all props and their current values
@@ -219,7 +219,7 @@ Example:
 ```coffeescript
 # load: http://localhost:9000/neptune/demos/art_react/quixx/?dev=true
 # in the console:
-Art.activeCanvasElements[0].find("qwixx")[0].logInspectRender({size:100}) 
+Art.activeCanvasElements[0].find("qwixx")[0].logInspectRender({size:100})
 ```
 
 ![](https://github.com/Imikimi-LLC/oz/blob/master/artenginejs/documentation/screens/logInspectRender.png)
@@ -264,7 +264,7 @@ element.toBitmap area: "parentLogicalArea", (bitmap) -> ...
 
 ```
 
-See: [[ArtEngine Element Geometry#logicalarea-vs-paddingarea-vs-drawarea]]
+See: [[Element Geometry#logicalarea-vs-paddingarea-vs-drawarea]]
 
 ### Inspect Structure
 
