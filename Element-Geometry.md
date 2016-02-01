@@ -8,6 +8,7 @@ Each element represents a rectangular[(1)](#footnotes) area. In the basic case, 
 
 ![element geometry](https://github.com/Imikimi-LLC/oz/blob/master/artenginejs/documentation/diagrams/geometry.png)
 
+
 ### Location and Axis
 
 A third point property, **axis** can be used to shift the element's area proportionally to its **size**. By default **axis** is set to the upper-left-corner or point(0, 0). That is the basic case in the diagram above. However, if the **axis** is set to the center of the element, point(.5, .5), then the **location** property effectively specifies where the center of the element will be in the parent-space: 
