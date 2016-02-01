@@ -51,6 +51,82 @@ new Element size: cs: 1
 new Element size: wcw: 1, hch: 1
 ```
 
+### PointLayout: Legal Values for `location` and `size` properties
+
+Size and Location are both PointLayout properties. This means they generate both `x` and `y` values. They can be initialized as a:
+
+* constant layout with fixed values
+* dynamic layout expressed as an aribtrary function of parent-size and children-size
+* dynamic layout expressed as a set of options
+
+#### Constant Layout Examples
+
+```coffeescript
+size: null        # x = y = 0
+size: undefined   # x = y = 0
+size: point 1, 2  # x = 1, y = 2
+size: 123         # x = y = 123
+```
+
+#### Dynamic Layout as a Function
+
+```coffeescript
+(ps, cs) -> Point:
+```
+
+Layout is an abitrary function based on ps (parent-size) and cs (children-size) returning a point.
+Note, this is the least efficient option UNLESS the function directly returns ps or cs.
+Why? Otherwise you are creating new points each time the function is called.
+
+#### Dynamic Layout expressed as an options object
+
+```coffeescript
+# NOTE: there are additional aliases listed below
+
+# layoutX = x if isFunction x
+x:         (ps, cs) -> number
+
+# layoutX is the sum of:
+x:         k # -> k
+xpw:       k # -> k * ps.w
+xcw:       k # -> k * cs.w
+plus:      k # -> k
+ps:        k # -> k * ps.w
+cs:        k # -> k * cs.w
+
+# layoutY = y if isFunction y
+y:         (ps, cs) -> number
+
+# layoutY is the sum of:
+y:         k # -> k
+yph:       k # -> k * ps.h
+ych:       k # -> k * cs.h
+plus:      k # -> k
+ps:        k # -> k * ps.h
+cs:        k # -> k * cs.h
+```
+
+#### Layout Option Aliases
+```coffeescript
+w:                        x
+h:                        y
+wpw:                      xpw
+hph:                      yph
+wcw:                      xcw
+hch:                      ych
+
+width:                    x
+height:                   y
+width_parentWidth:        xpw
+height_parentHeight:      yph
+width_childrenWidth:      xcw
+height_childrenHeight:    ych
+
+x_parentWidth:            xpw
+y_parentHeight:           yph
+x_childrenWidth:          xcw
+y_childrenHeight:         ych
+```
 # UPDATED TO THIS POINT (2016-02-01)
 
 ### Understanding Layout Property Abbreviated Field Names
