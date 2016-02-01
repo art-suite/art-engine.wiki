@@ -61,9 +61,14 @@ Size and Location are both PointLayout properties. This means they generate both
 
 #### Constant Layout Examples
 
+Constant layout values can be anything that is not a function or an object that is legal for an Atomic.Point constructor:
+
 ```coffeescript
-size: 123         # x = y = 123
-size: point 1, 2  # x = 1, y = 2
+size: 123           # x = y = 123
+size: point 1, 2    # x = 1, y = 2
+size: [1, 2]        # x = 1, y = 2
+size: "centerRight" # x = 1, y = .5 (named point) 
+size: "1, 2"        # x = 1, y = 2
 ```
 
 #### Dynamic Layout as a Function
