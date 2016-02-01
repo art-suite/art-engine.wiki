@@ -19,7 +19,8 @@ This page needs diagrams! But the basics are here.
 ### Layout Property Examples
 
 ```coffeescript
-# elements with location:0 and size == parent.size
+# elements with location:0 and size == parent.size, the defaults
+new Element 
 new Element size: ps:1
 new Element location: 0, size: ps:1
 new Element size: ww:1, hh:1
