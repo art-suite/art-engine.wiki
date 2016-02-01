@@ -77,6 +77,8 @@ element.elementToParentMatrix = Matrix
   .translate(location)
 ```
 
+Normally, elementToParentMatrix is generated from currentLocation, currentSize, axis, angle and scale, but it can be set directly. Doing so causes location, angle, and scale to be ignored. Setting any of those three properties later will cause the manually-set elementToParentMatrix property to be discarded. 
+
 ### Geometry Property Summary
 
 Dynamic Layout Properties:
@@ -88,8 +90,6 @@ Concrete, non-Dynamic Properties
 
 Concrete and Computed Properties
 * **elementToParentMatrix**
-
-Normally, elementToParentMatrix is generated from currentLocation, currentSize, axis, angle and scale, but it can be set directly. Doing so causes location, angle, and scale to be ignored. Setting any of those three properties later will cause the manually-set elementToParentMatrix property to be discarded. 
 
 Computed Properties:
 * **currentSize**
