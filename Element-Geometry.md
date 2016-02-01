@@ -6,7 +6,7 @@ Each element represents a rectangular[(1)](#footnotes) area. In the basic case, 
 * **location** specifies the location of the upper-left-corner of an element relative to the parent's upper-left-corner. 
 * **size** specifies the distance from the upper-left-corner of an element to its lower-right-corner.
 
-![element geometry](https://github.com/Imikimi-LLC/oz/blob/master/artenginejs/documentation/diagrams/geometry.png)
+![element geometry](https://raw.githubusercontent.com/wiki/Imikimi-LLC/art-engine/diagrams/geometry.png)
 
 
 ### Location and Axis
