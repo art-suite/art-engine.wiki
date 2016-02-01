@@ -14,22 +14,36 @@ This page needs diagrams! But the basics are here.
 ### Layout Property Examples
 
     # elements with location:0 and size == parent.size
-    new Element layout: ss:1
-    new Element layout: l:0, ss:1
-    new Element layout: ww:1, hh:1
-    new Element layout: x:0, y:0, ww:1, hh:1
+    new Element size: ps:1
+    new Element location: 0, size: ps:1
+    new Element size: ww:1, hh:1
+    new Element 
+      location: x:0, y:0
+      size: ww:1, hh:1
 
     # element with centered within its parent with width == height == 250
-    new Element axis:.5, layout: ls:.5, s:250
-    new Element axis:.5, layout: xw:.5, yh:.5, w:250, h:250
+    new Element 
+      axis:.5
+      location: ps: .5
+      size: 250
+    new Element 
+      axis:.5
+      layout: xw:.5, yh:.5
+      size: w:250, h:250
 
     # element with location: point(10, 20) and size: point(30, 40)
-    new Element layout: l: point(10, 20), s: point(30, 40)
-    new Element layout: x:10, y:20, w:30, y:40
+    new Element 
+      location: point 10, 20
+      size:     point 30, 40
+    new Element 
+      location: x:10, y:20
+      size:     w:30, y:40
 
     # element which resizes with children
-    new Element layout: scs: 1
-    new Element layout: wcw: 1, hch: 1
+    new Element size: cs: 1
+    new Element size: wcw: 1, hch: 1
+
+# UPDATED TO THIS POINT (2016-02-01)
 
 ### Understanding Layout Property Abbreviated Field Names
 
