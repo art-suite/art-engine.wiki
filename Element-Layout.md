@@ -8,7 +8,9 @@ This page needs diagrams! But the basics are here.
 
 ### Definition: Layout
 
-* **Geometry**: Each element's geometry has a set of current values - its "current geometry."
+* **Geometry**: Each element's geometry has a set of current values - its "current geometry." You can access these values as follows:
+  * element.currentLocation
+  * element.currentSize
 * **Layout**: An element's layout describes how its geometry should be computed, and updated based on its parent's **size** and the combined size of its children.
 
 ### Layout Property Examples
