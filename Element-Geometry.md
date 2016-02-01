@@ -21,6 +21,9 @@ A third point property, **axis** can be used to shift the element's area proport
 #### New! Named Points Make Specifying the Common Axis' Easy
 
 ```coffeescript
+
+# diagram of the common named-points
+
  'topLeft'------'topCenter'--------'topRight'
      |                                 |
      |                                 |
@@ -29,6 +32,7 @@ A third point property, **axis** can be used to shift the element's area proport
      |                                 |
 'bottomLeft'---'bottomCenter'-----'bottomRight'
 
+# Values for each named-point:
 topLeft:      point 0,   0
 topCenter:    point 1/2, 0
 topRight:     point 1,   0
@@ -39,7 +43,7 @@ bottomLeft:   point 0,   1
 bottomCenter: point 1/2, 1
 bottomRight:  point 1,   1
 
-Additional aliases:
+# Additional named-point aliases:
 left:         topLeft
 top:          topLeft
 center:       topCenter
