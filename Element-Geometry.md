@@ -79,17 +79,25 @@ element.elementToParentMatrix = Matrix
 
 ### Geometry Property Summary
 
-Concrete Geometry Properties:
-
+Dynamic Layout Properties:
 * **size**
-* **elementToParentMatrix**
+* **location**
+
+Concrete, non-Dynamic Properties
 * **axis**[(2)](#footnotes)
 
-Virtual Geometry Properties:
+Concrete and Computed Properties
+* **elementToParentMatrix**
 
-* **location**
+Normally, elementToParentMatrix is generated from currentLocation, currentSize, axis, angle and scale, but it can be set directly. Doing so causes location, angle, and scale to be ignored. Setting any of those three properties later will cause the manually-set elementToParentMatrix property to be discarded. 
+
+Computed Properties:
+* **currentSize**
+* **currentLocation**
+Virtual Geometry Properties:
 * **angle**
 * **scale**
+* NOTE: These are going to change. They will become concrete properties, though they will still be used to generate **elementToParentMatrix**.
 
 ### logicalArea vs paddingArea vs drawArea
 
@@ -106,3 +114,4 @@ Virtual Geometry Properties:
 
 1. Technically, each element represents a *trapezoidal* area. The 2D linear transformation matrix property **elementToParentMatrix** supports translation, rotation, scaling and *skewing*.
 2. The **axis** property is *only* used when getting and setting **location**, **angle** or **scale** properties. It does not actually effect an element's geometry except for when one of those three virtual-properties are set.
+
