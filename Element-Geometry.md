@@ -18,6 +18,35 @@ A third point property, **axis** can be used to shift the element's area proport
 ![](https://raw.githubusercontent.com/wiki/Imikimi-LLC/art-engine/diagrams/common_axis_values.png)
 > NOTE: If the x and y values for **axis** are different, you need to create a point object. For example, the top-center axis shown above needs to be: **axis: point 0, .5**
 
+#### New! Named Points Make Specifying the Common Axis' Easy
+
+```coffeescript
+ 'topLeft'------'topCenter'--------'topRight'
+     |                                 |
+     |                                 |
+'centerLeft'   'centerCenter'     'centerRight'
+     |                                 |
+     |                                 |
+'bottomLeft'---'bottomCenter'-----'bottomRight'
+
+topLeft:      point 0,   0
+topCenter:    point 1/2, 0
+topRight:     point 1,   0
+centerLeft:   point 0,   1/2
+centerCenter: point 1/2, 1/2
+centerRight:  point 1,   1/2
+bottomLeft:   point 0,   1
+bottomCenter: point 1/2, 1
+bottomRight:  point 1,   1
+
+Additional aliases:
+left:         topLeft
+top:          topLeft
+center:       topCenter
+right:        topRight
+bottom:       bottomLeft
+```
+
 ### Scale, Angle and Axis
 
 Two other properties are effected by the **axis**. 
