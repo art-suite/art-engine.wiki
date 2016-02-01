@@ -1,0 +1,125 @@
+### Before you continue!
+
+Be sure to read and understand [[ArtEngine Element Geometry]].
+
+### TODO
+
+This page needs diagrams! But the basics are here.
+
+### Definition: Layout
+
+* **Geometry**: Each element's geometry has a set of current values - its "current geometry." 
+* **Layout**: An element's layout describes how its geometry should be computed, and updated based on its parent's **size** and the combined size of its children.
+
+### Layout Property Examples
+
+    # elements with location:0 and size == parent.size
+    new Element layout: ss:1
+    new Element layout: l:0, ss:1
+    new Element layout: ww:1, hh:1
+    new Element layout: x:0, y:0, ww:1, hh:1
+
+    # element with centered within its parent with width == height == 250
+    new Element axis:.5, layout: ls:.5, s:250
+    new Element axis:.5, layout: xw:.5, yh:.5, w:250, h:250
+
+    # element with location: point(10, 20) and size: point(30, 40)
+    new Element layout: l: point(10, 20), s: point(30, 40)
+    new Element layout: x:10, y:20, w:30, y:40
+
+    # element which resizes with children
+    new Element layout: scs: 1
+    new Element layout: wcw: 1, hch: 1
+
+### Understanding Layout Property Abbreviated Field Names
+
+What the heck do: **x/xw/ww/hh/ss/ls** etc mean???
+
+The first letter refers to the current element's geometry property you are configuring. For example: **x/xw/xh/xcw/xch** all set the **x** part of the element's location. The valid first-letters are specify layout for the following element properties:
+
+* **x**: location.x
+* **y**: location.y
+* **w**: size.w (width)
+* **h**: size.h (height)
+* **s**: size
+* **l**: location
+
+The tail of the abbreviation specifies the following ('_' represents the first letter):
+
+* **_**: Constant (multiply * 1)
+* **_w**: Multiply by parent.size.w (parent width)
+* **_h**: Multiply by parent.size.h (parent height)
+* **_cw**: Multiply by total children width
+* **_ch**: Multiply by total children height
+* **_s**: Multiply by parent.size
+
+All the fields with the same first letter are added up to set that part of the element's geometry. Example:
+
+```
+Element
+  layout: w: 10, ww: 0.5, wcw: 0.25
+
+# element.size.x = 10 + parent.size.x * 0.5 + childrenSize.x * 0.25
+```
+
+> NOTE: Not all first-letter / tail abbreviation combinations are valid. See the [layout property reference](#layout-property-reference) below.
+
+### Layout Property Reference
+
+    primary options:
+      x, xw, xh:
+        location.x = x + xw * parent.size.w + xh * parent.size.h
+    
+      y, yh, yw:
+        location.y = y + yh * parent.size.h + yw * parent.size.w
+    
+      w, ww, wh, wcw, wch:
+        size.w =
+          w +
+          ww * parent.size.w   + wh  * parent.size.h +
+          wcw * childrenSize.w + wch * childrenSize.h
+    
+      h, hw, hh, hcw, hch
+        size.h =
+          h +
+          hh * parent.size.h   + hw  * parent.size.w +
+          hch * childrenSize.h + hcw * childrenSize.w
+    
+    pair-wise shortcuts:
+      # v is converted into a point: v = point v
+      # v can be a number or a point value
+      s:   v  => w:   v.x, h:   v.y
+      ss:  v  => ww:  v.x, hh:  v.y
+      scs: v  => wcw: v.x, hch: v.y
+      l:   v  => x:   v.x, y:   v.y
+      ls:  v  => xw:  v.x, yh:  v.y
+
+    sublayout options:
+      These options each describe a layout used as a sub-part of the primary layout's calculations.
+      All layout options apply, even recursively.
+    
+      max
+             # sublayout: all layout options apply
+             # specifies a maximum layout
+             # x, y, width and/or height will never exceed the values computed using the "max" layout
+      min
+             # sublayout: all layout options apply
+             # specifies a minimum layout
+             # x, y, width and/or height will never be less than the values computed using the "min" layout
+
+### childrenLayout and inFlow Properties
+
+In addition to the **layout** property, there are two other important layout-related properties: 
+
+* **childrenLayout**: options: ["area", "flow", "flowRight", "flowCenter"], default: "area"
+* **inFlow**: options: [true, false], default: true
+
+If an element's **childrenLayout** is set to one of the **"flow"** options then all of its children with **inFlow** == true will have their locations set by flowing them much like how text flows.
+
+Children with **inFlow** == false are laid out the same regardless if the parent element's **childrenLayout** is "flow" or not.
+
+### Deprecations
+
+   # the new padding and margin properties make these obsolete
+   layout: withinMargin: 10
+   layout: within: (sub-layout options)
