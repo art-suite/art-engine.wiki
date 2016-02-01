@@ -13,9 +13,9 @@ Each element represents a rectangular[(1)](#footnotes) area. In the basic case, 
 
 A third point property, **axis** can be used to shift the element's area proportionally to its **size**. By default **axis** is set to the upper-left-corner or point(0, 0). That is the basic case in the diagram above. However, if the **axis** is set to the center of the element, point(.5, .5), then the **location** property effectively specifies where the center of the element will be in the parent-space: 
 
-![](https://github.com/Imikimi-LLC/oz/blob/master/artenginejs/documentation/diagrams/axis_and_location.png)
+![](https://raw.githubusercontent.com/wiki/Imikimi-LLC/art-engine/diagrams/axis_and_location.png)
 
-![](https://github.com/Imikimi-LLC/oz/blob/master/artenginejs/documentation/diagrams/common_axis_values.png)
+![](https://raw.githubusercontent.com/wiki/Imikimi-LLC/art-engine/diagrams/common_axis_values.png)
 > NOTE: If the x and y values for **axis** are different, you need to create a point object. For example, the top-center axis shown above needs to be: **axis: point 0, .5**
 
 ### Scale, Angle and Axis
