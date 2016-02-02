@@ -46,39 +46,36 @@ From Art.Atomic:
 
 ### Art.DevTools.DomConsole
 
-The "DomConsole" is an alternative console to the browser's built-in console. It is display-only. You should still enter javascript commands in the browser console. However, when enabled, the Art "log" function will log to both the DomConsole and the browser's console. The DomConsole has the following benefits:
+The "DomConsole" is an alternative console to the browser's built-in console. It is display-only. You should still enter javascript commands in the browser console. However, when enabled, the Art.Foundation "log" function will log to both the DomConsole and the browser's console. The DomConsole has the following benefits:
 
 1. it displays images
-2. it has a friendlier collapsable hierarchy for complex objects.
-3. it has limited syntax highlighting
-4. many Art classes know how to be inspected for "pretty" display
+1. it displays the color of Art.Atomic.Color objects and standard HTML color strings
+1. it has a friendlier collapsable hierarchy for complex objects.
+1. it has limited syntax highlighting
+1. many Art classes know how to be inspected for "pretty" display
 
 > NOTE: It's useful to bind the "log" function globally: Art.bindGlobally()
 
 ##### Enable the DomConsole:
 
-Require one of these:
-* require 'lib/art'
-* require 'lib/art/dev_tools'
-* require 'lib/art/dev_tools/dom_console'
-
 ```coffeescript
-Art.DevTools.DomConsole.enable()
+DomConsole = require 'art-foundation/dev_tools/dom_console'
+DomConsole.enable()
 ```
 
 ##### API
 
 ```coffeescript
 # enable or disable the dom console
-Art.DevTools.DomConsole.enable()
-Art.DevTools.DomConsole.disable()
+DomConsole.enable()
+DomConsole.disable()
 
 # once enabled, you can show or hide it
-Art.DevTools.DomConsole.show()
-Art.DevTools.DomConsole.hide()
+DomConsole.show()
+DomConsole.hide()
 
 # clear the dom-console's contents
-Art.DevTools.DomConsole.reset()
+DomConsole.reset()
 ```
 
 # Art Engine
