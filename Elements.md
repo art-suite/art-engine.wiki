@@ -20,6 +20,10 @@
 
 * all things text
 
+### CustomShapeElement
+
+* allows you to describe a custom vector shape to present on screen.
+
 # Shape-Draw Children
 
 * If a shape has no children, it draws itself (filled with a solid color).
@@ -50,20 +54,19 @@
 
 ### Bitmap
 
-### RectangleShadow 
+* Draw an image on screen.
+* The image can be provided in many ways:
+  - source: URL 
+  - bitmap: HTMLImageElement
+  - bitmap: Art.Canvas.Bitmap
+* Supports several layoutModes and the ability to specify a focus for flexible clipping and zooming.
 
-* draw a fast shadow in a rectangular shape
+### PagingScrollElement   
 
-### ScrollElement   
+* Add children, watch them scroll!
 
-* Expects a single child. If the child is bigger than it, 
-* it responds to swipe gestures to scroll the child.
+This element is powerful in that it supports an easy way to scroll through an infinite amount of content.
 
 ### TextInput       
 
 * Synchronizes a dom <input> element overlay for text input.
-
-# Deprecated
-
-* Gradient: Use Fill with appropriate gradient properties
-* ParagraphTextElement: Identical to TextElement except a slightly different default layout.
