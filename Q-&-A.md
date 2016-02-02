@@ -5,14 +5,14 @@ A: Short answer below. For more, see [ArtEngine-Elements](https://github.com/Imi
     Element
     CanvasElement
     Rectangle
+    CustomShapeElement
     TextElement
     Fill
     Outline
     Bitmap
     Blur
     Shadow
-    RectangleShadow
-    ScrollElement
+    PagingScrollElement
     TextInput
 
 #### Q: How does element flow work in AIM? How do the layout arguments to AIM elements work?
