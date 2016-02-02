@@ -1,7 +1,7 @@
 ### PointerEvents
 
-* NOTE: pointer* events happen with touches or mice when buttons are down. mouse* events only happen on PCs with the mouse moves with no button down.
-* NOTE: On mobile, each touch gets its own set of pointer* events. Each touch has its own unique ID so you can track it. See the demos/paint.
+> NOTE: pointer* events happen with touches or mice when buttons are down. mouse* events only happen on PCs with the mouse moves with no button down.
+> NOTE: On mobile, each touch gets its own set of pointer* events. Each touch has its own unique ID so you can track it. See the demos/paint.
 
 * pointerCancel
 * pointerDown
