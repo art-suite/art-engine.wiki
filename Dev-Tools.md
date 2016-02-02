@@ -1,11 +1,28 @@
-# Art
+NOTE: 2016-02-02 I think most of these still work in some way, but many have changed in their details.
+
+### Neptune Namespaces
+
+All Art.* libraries are bound to the global Neptune namespace:
+
+```coffeescript
+Neptune.Art.Foundation
+Neptune.Art.Atomic
+Neptune.Art.Canvas
+Neptune.Art.Engine
+Neptune.Art.React
+Neptune.Art.Flux
+```
+
+If your project also uses Neptune-Namespaces, it, too, will be bound to Neptune:
+
+```coffeescript
+Neptune.KimiLife
+Neptune.Qtp
+```
 
 ### Art Namespace Global Binding
 
-Including either of the following will bind the Art namespace globally:
-
-* require 'lib/art'
-* require 'lib/art/global_binding'
+2016: Not currently supported in the new NPM packages.
 
 Invoking Art.bindGlobally() will bind some core methods and classes globally:
 
@@ -29,7 +46,7 @@ From Art.Atomic:
 
 ### Art.DevTools.DomConsole
 
-The "DomConsole" is an alterative console to the browser's built-in console. It is display-only. You should still enter javascript commands in the browser console. However, when enabled, the Art "log" function will log to both the DomConsole and the browser's console. The DomConsole has the following benefits:
+The "DomConsole" is an alternative console to the browser's built-in console. It is display-only. You should still enter javascript commands in the browser console. However, when enabled, the Art "log" function will log to both the DomConsole and the browser's console. The DomConsole has the following benefits:
 
 1. it displays images
 2. it has a friendlier collapsable hierarchy for complex objects.
