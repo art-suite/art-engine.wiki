@@ -33,7 +33,9 @@ HTML vs ArtEngine
 
 # Where to Start
 
-Though you can write apps in the ArtEngine directly, the preferred method is to use ArtReact and ArtFlux. To get started, follow the instructions for the ArtReact Boiler Plate app: https://github.com/Imikimi-LLC/art-react-boiler_plate
+Though you can write apps in the ArtEngine directly, the preferred method is to use ArtReact and ArtFlux. To get started, follow the instructions for the ArtReact Boiler Plate app: 
+
+* https://github.com/Imikimi-LLC/art-react-boiler_plate
 
 ### A Note on CSS and Styles
 
