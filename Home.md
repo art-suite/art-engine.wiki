@@ -37,13 +37,17 @@ Though you can write apps in the ArtEngine directly, the preferred method is to 
 
 * https://github.com/Imikimi-LLC/art-react-boiler_plate
 
-### A Note on CSS and Styles
+# More Pros and Cons: HTML vs ArtEngine
+
+### CSS and Styles
 
 CSS consists of two things. The first is whole bunch of new properties for DOM Elements. The second is its namesake, “Cascading Style Sheets.” There are many problems with this abstraction. Rather than dwell on them, I think the key is to realize what CSS is trying to do. Its whole point is to reduce repetition. In other words, DRY. In programing languages, we have a whole host of tools that have been refined over decades to achieve this exact goal in the most powerful ways known: functions, objects, modules, arrays, etc... The correct way to handle “styles” (i.e. common properties across elements) is to:
 
 - Don’t abstract until you need to (YAGNI).
 - Once you have repetition, move the repeated code into a single location and re-use it. Basically, create a “style” module.
 - Repeat as necessary.
+
+With the ArtEngine there is no special support for styles. Instead, you can trivially abstract your commonly used properties using all the power of Javascript functions, objects and more.
 
 ### Cons to writing Apps purely in ArtEngine
 
