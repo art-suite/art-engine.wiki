@@ -19,6 +19,7 @@ HTML vs ArtEngine
 * Layout is powerful, predictable and extensible.
 * Styles can be implemented with the full range of powerful Javascript/Coffeescript abstractions.
 * Drawing is designed for the graphic designer. It is powerful, efficient, extensible, and provides full access to the underlying Canvas/WebGL toolkit.
+* Element properties can be strings, numbers, arrays, JSON-structures or custom types like Art-Atomics.
 * Entire apps can be written in pure, syntax-light CoffeeScript.
 
 ##### HTML/DOM/CSS
@@ -29,6 +30,7 @@ HTML vs ArtEngine
 * Layout is unpredictable and not extensible.
 * CSS Styles are leaky, limited, and non-extensible
 * Drawing is not extensible.
+* Element properties must all be strings
 * Requires three syntax-heavy "languages" to program: HTML, CSS, Javascript
 
 # Where to Start
@@ -48,13 +50,35 @@ A more example-best way to learn about the Art-Apps is to look at the ArtEngine 
 
 ### CSS and Styles
 
-CSS consists of two things. The first is whole bunch of new properties for DOM Elements. The second is its namesake, “Cascading Style Sheets.” There are many problems with this abstraction. Rather than dwell on them, I think the key is to realize what CSS is trying to do. Its whole point is to reduce repetition. In other words, DRY. In programing languages, we have a whole host of tools that have been refined over decades to achieve this exact goal in the most powerful ways known: functions, objects, modules, arrays, etc... The correct way to handle “styles” (i.e. common properties across elements) is to:
+CSS consists of two major parts. The first is a whole bunch of new properties for DOM Elements. The second is its namesake, “Cascading Style Sheets.” There are many problems with this abstraction, but the main problem lies in its failure to deliver on its primary goal. The key is to realize what CSS is trying to do. The whole point is to reduce repetition. At first pass it seems CSS achieves this, but when you compare it to the alternative, it becomes clear how terribly it missed the mark.
+
+A popular term for reducing repetition in code is "DRY" - "don't repeat yourself." In programing languages, we have a whole host of tools, refined over decades to achieve this exact goal in the most powerful ways known: functions, objects, modules, arrays, etc... CSS is a terrible abstraction for reducing repetition. It is leaky, non-composable, and global to just name a few traits which would be universally shunned if it were a programming language feature. 
+
+The correct way to handle “styles” (i.e. common properties across elements) is to:
 
 - Don’t abstract until you need to (YAGNI).
-- Once you have repetition, move the repeated code into a single location and re-use it. Basically, create a “style” module.
+- Once you have repetition, move the repeated code into a single location and re-use it. 
+  - Basically, create a “style” module or class. 
+  - As your styles get more complex, you can use functions, composition and inheritance to ensure clean, DRY, maintainable code.
 - Repeat as necessary.
 
-With the ArtEngine there is no special support for styles. Instead, you can trivially abstract your commonly used properties using all the power of Javascript functions, objects and more.
+ArtEngine has no special support for styles. Instead, you get access to the full power of Javascript, all the Art libraries and any other Javascript library you desire. There is, however, one small feature in ArtReact which makes using "styles" elegant and simple. When constructing a Component or VirtualElement you can pass in more than one properties object. The constructor will merge all the properties together. Later-passed-in props-object-properties get priority.
+
+For example:
+
+```coffeescript
+bodyText = 
+  fontFamily: 'sans-serif'
+  fontSize: 16
+
+successFontColor = 
+  fontColor: 'green'
+
+module.exports = createComponentFactory
+  render: ->
+    TextElement bodyText, successFontColor,
+      text: "Hello, world!"
+```
 
 ### Cons to writing Apps purely in ArtEngine
 
