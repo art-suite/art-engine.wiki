@@ -27,7 +27,7 @@ HTML vs ArtEngine
 * Contains decades of obsolete features
 * Elements are leaky. Any element can escape all its enclosing elements. Any element's layout can effect all parent or children elements without parents or children having any say.
 * Layout is unpredictable and not extensible.
-* CSS Styles are a leaky, limited, and non-extensible abstraction
+* CSS Styles are leaky, limited, and non-extensible
 * Drawing is not extensible.
 * Requires three syntax-heavy "languages" to program: HTML, CSS, Javascript
 
