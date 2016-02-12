@@ -11,16 +11,6 @@
 
 HTML vs ArtEngine
 
-##### HTML/DOM/CSS
-* Based on Web standards
-* Designed for documents
-* Contains decades of obsolete features
-* Elements are leaky. Any element can escape all its enclosing elements. Any element's layout can effect all parent or children elements without parents or children having any say.
-* Layout is unpredictable and not extensible.
-* CSS Styles are a leaky, limited, and non-extensible abstraction
-* Drawing is not extensible.
-* Requires three syntax-heavy "languages" to program: HTML, CSS, Javascript
-
 ##### ArtEngine
 * Based on Web standards
 * Designed for apps
@@ -30,6 +20,16 @@ HTML vs ArtEngine
 * Styles can be implemented with the full range of powerful Javascript/Coffeescript abstractions.
 * Drawing is designed for the graphic designer. It is powerful, efficient, extensible, and provides full access to the underlying Canvas/WebGL toolkit.
 * Entire apps can be written in pure, syntax-light CoffeeScript.
+
+##### HTML/DOM/CSS
+* Based on Web standards
+* Designed for documents
+* Contains decades of obsolete features
+* Elements are leaky. Any element can escape all its enclosing elements. Any element's layout can effect all parent or children elements without parents or children having any say.
+* Layout is unpredictable and not extensible.
+* CSS Styles are a leaky, limited, and non-extensible abstraction
+* Drawing is not extensible.
+* Requires three syntax-heavy "languages" to program: HTML, CSS, Javascript
 
 # Where to Start
 
