@@ -67,6 +67,8 @@ ArtEngine has no special support for styles. Instead, you get access to the full
 For example:
 
 ```coffeescript
+{createComponentFactory, TextElement} = require 'art-react'
+
 bodyText = 
   fontFamily: 'sans-serif'
   fontSize: 16
