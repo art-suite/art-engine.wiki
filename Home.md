@@ -9,11 +9,9 @@
 
 # Why ArtEngine?
 
-DOM vs ArtEngine
+HTML vs ArtEngine
 
-### Layout
-
-##### CSS/HTML/DOM
+##### HTML/DOM/CSS
 * Based on Web standards
 * Designed for documents
 * Contains decades of obsolete features
@@ -21,6 +19,7 @@ DOM vs ArtEngine
 * Layout is unpredictable and not extensible.
 * CSS Styles are a leaky, limited, and non-extensible abstraction
 * Drawing is not extensible.
+* Requires three syntax-heavy "languages" to program: HTML, CSS, Javascript
 
 ##### ArtEngine
 * Based on Web standards
@@ -30,6 +29,7 @@ DOM vs ArtEngine
 * Layout is powerful, predictable and extensible.
 * Styles can be implemented with the full range of powerful Javascript/Coffeescript abstractions.
 * Drawing is designed for the graphic designer. It is powerful, efficient, extensible, and provides full access to the underlying Canvas/WebGL toolkit.
+* Entire apps can be written in pure, syntax-light CoffeeScript.
 
 ### A Note on CSS and Styles
 
@@ -38,3 +38,13 @@ CSS consists of two things. The first is whole bunch of new properties for DOM E
 - Don’t abstract until you need to (YAGNI).
 - Once you have repetition, move the repeated code into a single location and re-use it. Basically, create a “style” module.
 - Repeat as necessary.
+
+### Cons to writing Apps purely in ArtEngine
+
+There are small shortcomings in the current implementation which will be fixed over time. I'm going to skip those here. There are a few core shortcomings which cannot be easily overcome which you should be aware of:
+
+From the browsers point of view, there is not text on the page. This means users cannot search for text within the page nor select and copy text from the page. The latter is more of a mixed blessing. Even the best of sites have failed to correctly disable text selecting resulting in odd states when a user accidentally click-drags a random part of the screen.
+
+Both of these shortcomings can be solved within an ArtEngine app with a custom search or custom text-copy features. However, we no longer get those features for free. Note that Google Docs implements custom in-page search which replaces the browser native search.
+
+From any web-spider's point of view your app also doesn't contain any text. This means Google search cannot index your site without certain additional steps. The programatic answer is for your web-server to generate a drastically simplified version of your page in HTML which contains the important text for Google's spider. However honest and non-manipulative this is, Google's spider may not like being fed specially generated content. I believe there is an answer here. I will update as we find it. -SBD
