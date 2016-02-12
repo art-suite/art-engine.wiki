@@ -31,6 +31,10 @@ HTML vs ArtEngine
 * Drawing is designed for the graphic designer. It is powerful, efficient, extensible, and provides full access to the underlying Canvas/WebGL toolkit.
 * Entire apps can be written in pure, syntax-light CoffeeScript.
 
+# Where to Start
+
+Though you can write apps in the ArtEngine directly, the preferred method is to use ArtReact and ArtFlux. To get started, follow the instructions for the ArtReact Boiler Plate app: https://github.com/Imikimi-LLC/art-react-boiler_plate
+
 ### A Note on CSS and Styles
 
 CSS consists of two things. The first is whole bunch of new properties for DOM Elements. The second is its namesake, “Cascading Style Sheets.” There are many problems with this abstraction. Rather than dwell on them, I think the key is to realize what CSS is trying to do. Its whole point is to reduce repetition. In other words, DRY. In programing languages, we have a whole host of tools that have been refined over decades to achieve this exact goal in the most powerful ways known: functions, objects, modules, arrays, etc... The correct way to handle “styles” (i.e. common properties across elements) is to:
