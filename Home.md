@@ -9,11 +9,11 @@
 
 ### See Also
 
-* [ArtFoundation](https://github.com/Imikimi-LLC/art-foundation/wiki)
-* [ArtAtomic](https://github.com/Imikimi-LLC/art-atomic/wiki)
-* [ArtCanvas](https://github.com/Imikimi-LLC/art-canvas/wiki)
-* [ArtReact](https://github.com/Imikimi-LLC/art-react/wiki)
-* [ArtFlux](https://github.com/Imikimi-LLC/art-flux/wiki)
+* [Art.Foundation](https://github.com/Imikimi-LLC/art-foundation/wiki)
+* [Art.Atomic](https://github.com/Imikimi-LLC/art-atomic/wiki)
+* [Art.Canvas](https://github.com/Imikimi-LLC/art-canvas/wiki)
+* [Art.React](https://github.com/Imikimi-LLC/art-react/wiki)
+* [Art.Flux](https://github.com/Imikimi-LLC/art-flux/wiki)
 
 # Why ArtEngine?
 
