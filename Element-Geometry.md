@@ -64,7 +64,7 @@ Both **scale** and **angle** perform their transforms centered on the element's 
 
 ### elementToParentMatrix - The REAL Geometry Story
 
-> NOTE: This needs updating. location, scale and angle are all now concrete. You can EITHER set those three components OR elementToParentMatrix. location and size are both 2d-layout properties which generate the read-only, concrete properties: currentLocation and currentSize.
+> NOTE: This needs updating. location, scale and angle are all now concrete. You can EITHER set `location, scale, angle and axis` OR `elementToParentMatrix`. `location and size` are both 2d-layout properties which generate the read-only, concrete properties: currentLocation and currentSize.
 
 Most of the properties we've discussed so far are actually **virtual properties**. **location**, **scale** and **angle** are all virtual. **size** and **axis** are **concrete properties**. They are stored, without any interpretation, directly in the element. 
 
