@@ -83,7 +83,7 @@ Dynamic Layout Properties:
 * **location**
 
 Concrete, non-Dynamic Properties
-* **axis**[(2)](#footnotes)
+* **axis**
 * **angle**
 * **scale**
 
@@ -110,4 +110,3 @@ Computed, readonly properties:
 ### Footnotes
 
 1. Technically, each element represents a *trapezoidal* area. The 2D linear transformation matrix property **elementToParentMatrix** supports translation, rotation, scaling and *skewing*.
-2. The **axis** property is *only* used when getting and setting **location**, **angle** or **scale** properties. It does not actually effect an element's geometry except for when one of those three virtual-properties are set.
