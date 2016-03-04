@@ -70,10 +70,10 @@ The property `elementToParentMatrix` can be set directly, but usually it is comp
 
 ```coffeescript
 elementToParentMatrix = Matrix
-  .translate axis.mul(currentSize).neg
-  .scale     scale
-  .rotate    angle
-  .translate currentLocation
+.translate axis.mul(currentSize).neg
+.scale     scale
+.rotate    angle
+.translate currentLocation
 ```
 
 ### Geometry Property Summary
