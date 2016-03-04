@@ -49,10 +49,14 @@ Though you can write apps in the ArtEngine directly, the preferred method is to 
 
 Since the documentation is far from complete at this time, we recommend learning directly from the code. All the Art* libraries are well tested. Running and examining their tests is the most definitive documentation. 
 
-A more example-best way to learn about the Art-Apps is to look at the ArtEngine and ArtReact demos:
+A more example-based way to learn about the Art-Apps is to look at the ArtEngine and ArtReact demos:
 
 * https://github.com/Imikimi-LLC/art-engine-demos
 * https://github.com/Imikimi-LLC/art-react-demos
+
+Last, you can just dive in and start an app. A good place to start is to clone the ArtReact boiler-plate application:
+
+* https://github.com/Imikimi-LLC/art-react-boiler_plate
 
 # More Pros and Cons: HTML vs ArtEngine
 
