@@ -97,9 +97,9 @@ Concrete and Computed Properties
 
 > SBD-SELF-NOTE: I think I'll split this into two properties: currentElementToParentMatrix and elementToParentMatrix
 
-Computed, readonly, concrete properties:
-* **currentSize**
-* **currentLocation**
+Computed, readonly properties:
+* **currentSize** (concrete)
+* **currentLocation** (virtual - computed from elementToParentMatrix and axis)
 
 ### logicalArea vs paddingArea vs drawArea
 
