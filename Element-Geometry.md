@@ -53,7 +53,7 @@ bottom:       bottomLeft
 
 ### Scale, Angle and Axis
 
-Two other properties are effected by the **axis**. 
+Two other properties are affected by the **axis**. 
 
 * **scale** is another point property. Its default values is point(1, 1). You can change the scale of an element and all its contents by changing its **scale** property. **scale** = 2 will double its size. **scale** = .5 will half it.
 * **angle** is a number in radians. With it you can rotate an element. **angle** = Math.PI will rotate it 180 degrees. **angle** = Math.PI/2 will rotate it 90 degrees counter-clockwise.
@@ -102,7 +102,7 @@ Virtual Geometry Properties:
 ### logicalArea vs paddingArea vs drawArea
 
 * **drawArea**: the rectangle that exactly covers all pixels touched by **draw**. Could be smaller or larger than **logicalArea**
-* **logicalArea**: rectangle determined by **@location**, **@axis** and **@size**. Area used by parent's flow and parent layout's "childrenSize". Not effected by **@padding**
+* **logicalArea**: rectangle determined by **@location**, **@axis** and **@size**. Area used by parent's flow and parent layout's "childrenSize". Not affected by **@padding**
 * **paddingArea**: **logicalArea** reduced/expanded by positive/negative @padding respectively. Children use this area for layout.
 
 ### DOC TODO
