@@ -64,15 +64,16 @@ Both **scale** and **angle** perform their transforms centered on the element's 
 
 ### elementToParentMatrix - The REAL Geometry Story
 
+Ultimately there are just two properties that define an elements concrete geometry: `elementToParentMatrix and currentSize`. 
+
 The property `elementToParentMatrix` can be set directly, but usually it is computed from the `location/currentLocation, scale, angle and axis` properties as follows:
 
 ```coffeescript
-# setting elementToParentMatrix given: axis, size, scale, angle and location
-element.elementToParentMatrix = Matrix
-  .translate(axis.mul(size).neg)
-  .scale(scale)
-  .rotate(angle)
-  .translate(location)
+elementToParentMatrix = Matrix
+  .translate axis.mul(currentSize).neg
+  .scale     scale
+  .rotate    angle
+  .translate currentLocation
 ```
 
 ### Geometry Property Summary
