@@ -94,7 +94,8 @@ Concrete, non-Dynamic Properties
 
 Concrete and Computed Properties
 * **elementToParentMatrix**
-> NOTE: I think I'll split this into two properties: currentElementToParentMatrix and elementToParentMatrix
+
+> SBD-SELF-NOTE: I think I'll split this into two properties: currentElementToParentMatrix and elementToParentMatrix
 
 Computed, readonly, concrete properties:
 * **currentSize**
