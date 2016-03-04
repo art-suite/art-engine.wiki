@@ -64,6 +64,8 @@ Both **scale** and **angle** perform their transforms centered on the element's 
 
 ### elementToParentMatrix - The REAL Geometry Story
 
+> NOTE: This needs updating. location, scale and angle are all now concrete. You can EITHER set those three components OR elementToParentMatrix. location and size are both 2d-layout properties which generate the read-only, concrete properties: currentLocation and currentSize.
+
 Most of the properties we've discussed so far are actually **virtual properties**. **location**, **scale** and **angle** are all virtual. **size** and **axis** are **concrete properties**. They are stored, without any interpretation, directly in the element. 
 
 You can get and set **location**, **scale** and **angle**, but they aren't actually stored in the Element. All three are derived from a combination of **axis** and another concrete property: **elementToParentMatrix**. This property can store an arbitrary 2D, linear matrix as an instance of Atomic.Matrix. Assuming **axis** is 0, you can set the **location** of an element by setting **elementToParentMatrix** = Matrix.translate(desiredLocation). Note this also sets **angle** to 0 and **scale** to 1.
@@ -114,4 +116,3 @@ Virtual Geometry Properties:
 
 1. Technically, each element represents a *trapezoidal* area. The 2D linear transformation matrix property **elementToParentMatrix** supports translation, rotation, scaling and *skewing*.
 2. The **axis** property is *only* used when getting and setting **location**, **angle** or **scale** properties. It does not actually effect an element's geometry except for when one of those three virtual-properties are set.
-
