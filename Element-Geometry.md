@@ -89,17 +89,16 @@ Dynamic Layout Properties:
 
 Concrete, non-Dynamic Properties
 * **axis**[(2)](#footnotes)
+* **angle**
+* **scale**
 
 Concrete and Computed Properties
 * **elementToParentMatrix**
+> NOTE: I think I'll split this into two properties: currentElementToParentMatrix and elementToParentMatrix
 
-Computed Properties:
+Computed, readonly, concrete properties:
 * **currentSize**
 * **currentLocation**
-Virtual Geometry Properties:
-* **angle**
-* **scale**
-* NOTE: These are going to change. They will become concrete properties, though they will still be used to generate **elementToParentMatrix**.
 
 ### logicalArea vs paddingArea vs drawArea
 
