@@ -78,16 +78,16 @@ elementToParentMatrix = Matrix
 
 ### Geometry Property Summary
 
-Dynamic Layout Properties:
+Concrete, Dynamic-Layout Properties:
 * **size**
 * **location**
 
-Concrete, non-Dynamic Properties
+Concrete Properties
 * **axis**
 * **angle**
 * **scale**
 
-Concrete and Computed Properties
+Concrete/Computed Property
 * **elementToParentMatrix**
 
 > SBD-SELF-NOTE: I think I'll split this into two properties: currentElementToParentMatrix and elementToParentMatrix
