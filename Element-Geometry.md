@@ -64,11 +64,7 @@ Both **scale** and **angle** perform their transforms centered on the element's 
 
 ### elementToParentMatrix - The REAL Geometry Story
 
-> NOTE: This needs updating. location, scale and angle are all now concrete. You can EITHER set `location, scale, angle and axis` OR `elementToParentMatrix`. `location and size` are both 2d-layout properties which generate the read-only, concrete properties: currentLocation and currentSize.
-
-Most of the properties we've discussed so far are actually **virtual properties**. **location**, **scale** and **angle** are all virtual. **size** and **axis** are **concrete properties**. They are stored, without any interpretation, directly in the element. 
-
-You can get and set **location**, **scale** and **angle**, but they aren't actually stored in the Element. All three are derived from a combination of **axis** and another concrete property: **elementToParentMatrix**. This property can store an arbitrary 2D, linear matrix as an instance of Atomic.Matrix. Assuming **axis** is 0, you can set the **location** of an element by setting **elementToParentMatrix** = Matrix.translate(desiredLocation). Note this also sets **angle** to 0 and **scale** to 1.
+The property `elementToParentMatrix` can be set directly, but usually it is computed from the `location/currentLocation, scale, angle and axis` properties as follows:
 
 ```coffeescript
 # setting elementToParentMatrix given: axis, size, scale, angle and location
@@ -78,8 +74,6 @@ element.elementToParentMatrix = Matrix
   .rotate(angle)
   .translate(location)
 ```
-
-Normally, elementToParentMatrix is generated from currentLocation, currentSize, axis, angle and scale, but it can be set directly. Doing so causes location, angle, and scale to be ignored. Setting any of those three properties later will cause the manually-set elementToParentMatrix property to be discarded. 
 
 ### Geometry Property Summary
 
