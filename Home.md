@@ -1,3 +1,7 @@
+### What is ArtEngine?
+
+> Design-oriented, extensible, composable user-interface framework for Web and Mobile.
+
 ### ArtEngine TOC
 
 * [[Element Geometry]]
