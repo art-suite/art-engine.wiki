@@ -64,7 +64,7 @@ Last, you can just dive in and start an app. A good place to start is to clone t
 
 * https://github.com/Imikimi-LLC/art-react-boiler_plate
 
-# More Pros and Cons: HTML vs ArtEngine
+### More Pros and Cons: HTML vs ArtEngine
 
 ##### CSS and Styles
 
