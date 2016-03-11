@@ -28,16 +28,7 @@ Both are based on Web standards.
 * Element properties must all be strings
 * Requires three syntax-heavy "languages" to program: HTML, CSS, Javascript
 
-### ArtEngine TOC
-
-* [[Element Geometry]]
-* [[Element Layout]]
-* [[Element]]
-* [[Elements]]
-* [[Events]]
-* [[Dev Tools]]
-
-### See Also
+# The ArtEngine Suite
 
 The Art.Engine itself is the UI framework. It is roughly equivalent to the DOM. Several other libraries come together to make the entire system work:
 
@@ -46,6 +37,15 @@ The Art.Engine itself is the UI framework. It is roughly equivalent to the DOM. 
 * [Art.Canvas](https://github.com/Imikimi-LLC/art-canvas/wiki) - HTMLCanvas and WebGL abstractions
 * [Art.React](https://github.com/Imikimi-LLC/art-react/wiki) - React-style app development
 * [Art.Flux](https://github.com/Imikimi-LLC/art-flux/wiki) - Shared and Remote data management
+
+# ArtEngine.Wiki TOC
+
+* [[Element Geometry]]
+* [[Element Layout]]
+* [[Element]]
+* [[Elements]]
+* [[Events]]
+* [[Dev Tools]]
 
 # Where to Start
 
