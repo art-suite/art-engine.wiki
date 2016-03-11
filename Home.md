@@ -2,23 +2,6 @@
 
 > Design-oriented, extensible, composable app framework for Web and Mobile.
 
-### ArtEngine TOC
-
-* [[Element Geometry]]
-* [[Element Layout]]
-* [[Element]]
-* [[Elements]]
-* [[Events]]
-* [[Dev Tools]]
-
-### See Also
-
-* [Art.Foundation](https://github.com/Imikimi-LLC/art-foundation/wiki)
-* [Art.Atomic](https://github.com/Imikimi-LLC/art-atomic/wiki)
-* [Art.Canvas](https://github.com/Imikimi-LLC/art-canvas/wiki)
-* [Art.React](https://github.com/Imikimi-LLC/art-react/wiki)
-* [Art.Flux](https://github.com/Imikimi-LLC/art-flux/wiki)
-
 # Why ArtEngine?
 
 HTML vs ArtEngine
@@ -44,6 +27,25 @@ Both are based on Web standards.
 * Drawing is not extensible.
 * Element properties must all be strings
 * Requires three syntax-heavy "languages" to program: HTML, CSS, Javascript
+
+### ArtEngine TOC
+
+* [[Element Geometry]]
+* [[Element Layout]]
+* [[Element]]
+* [[Elements]]
+* [[Events]]
+* [[Dev Tools]]
+
+### See Also
+
+The Art.Engine itself is the UI framework. It is roughly equivalent to the DOM. Several other libraries come together to make the entire system work:
+
+* [Art.Foundation](https://github.com/Imikimi-LLC/art-foundation/wiki) - standard lib for javascript/coffeescript
+* [Art.Atomic](https://github.com/Imikimi-LLC/art-atomic/wiki) - point, rectangle, color, etc... classes
+* [Art.Canvas](https://github.com/Imikimi-LLC/art-canvas/wiki) - HTMLCanvas and WebGL abstractions
+* [Art.React](https://github.com/Imikimi-LLC/art-react/wiki) - React-style app development
+* [Art.Flux](https://github.com/Imikimi-LLC/art-flux/wiki) - Shared and Remote data management
 
 # Where to Start
 
