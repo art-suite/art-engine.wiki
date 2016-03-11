@@ -2,7 +2,7 @@
 
 > Design-oriented, extensible, composable app framework for Web and Mobile.
 
-# Why ArtEngine?
+### Why ArtEngine?
 
 HTML vs ArtEngine
 
@@ -28,7 +28,7 @@ Both are based on Web standards.
 * Element properties must all be strings
 * Requires three syntax-heavy "languages" to program: HTML, CSS, Javascript
 
-# The ArtEngine Suite
+### The ArtEngine Suite
 
 The Art.Engine itself is the UI framework. It is roughly equivalent to the DOM. Several other libraries come together to make the entire system work:
 
@@ -38,7 +38,7 @@ The Art.Engine itself is the UI framework. It is roughly equivalent to the DOM. 
 * [Art.React](https://github.com/Imikimi-LLC/art-react/wiki) - React-style app development
 * [Art.Flux](https://github.com/Imikimi-LLC/art-flux/wiki) - Shared and Remote data management
 
-# ArtEngine.Wiki TOC
+### ArtEngine.Wiki TOC
 
 * [[Element Geometry]]
 * [[Element Layout]]
@@ -47,7 +47,7 @@ The Art.Engine itself is the UI framework. It is roughly equivalent to the DOM. 
 * [[Events]]
 * [[Dev Tools]]
 
-# Where to Start
+### Where to Start
 
 Though you can write apps in the ArtEngine directly, the preferred method is to use ArtReact and ArtFlux. To get started, follow the instructions for the ArtReact Boiler Plate app: 
 
@@ -66,7 +66,7 @@ Last, you can just dive in and start an app. A good place to start is to clone t
 
 # More Pros and Cons: HTML vs ArtEngine
 
-### CSS and Styles
+##### CSS and Styles
 
 CSS consists of two major parts. The first is a whole bunch of new properties for DOM Elements. The second is its namesake, “Cascading Style Sheets.” There are many problems with this abstraction, but the main problem lies in its failure to deliver on its primary goal. The key is to realize what CSS is trying to do. The whole point is to reduce repetition. At first pass it seems CSS achieves this, but when you compare it to the alternative, it becomes clear how terribly it missed the mark.
 
@@ -100,7 +100,7 @@ module.exports = createComponentFactory
       text: "Hello, world!"
 ```
 
-### Cons to writing Apps purely in ArtEngine
+##### Cons to writing Apps purely in ArtEngine
 
 There are small shortcomings in the current implementation which will be fixed over time. I'm going to skip those here. There are a few core shortcomings which cannot be easily overcome which you should be aware of:
 
