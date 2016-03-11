@@ -23,8 +23,9 @@
 
 HTML vs ArtEngine
 
+Both are based on Web standards.
+
 ##### ArtEngine
-* Based on Web standards
 * Designed for apps
 * Clean, simple, modern feature-set
 * Elements are proper modules. Each Element fully encapsulates all its descendants.
@@ -35,7 +36,6 @@ HTML vs ArtEngine
 * Entire apps can be written in pure, syntax-light CoffeeScript.
 
 ##### HTML/DOM/CSS
-* Based on Web standards
 * Designed for documents
 * Contains decades of obsolete features
 * Elements are leaky. Any element can escape all its enclosing elements. Any element's layout can effect all parent or children elements without parents or children having any say.
