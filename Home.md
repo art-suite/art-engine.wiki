@@ -1,8 +1,8 @@
 ### What is the Art-Suite?
 
-A collection of tools, primarily ArtEngine, ArtReact and ArtFlux, with following two main goals:
+A collection of tools with two main goals:
 
-1. One platform for writing Apps across the Web, Mobile-Web and 'native' Apps.
+1. One platform for writing Cloud-Enabled Apps across the Web, Mobile-Web and 'native' Apps.
 2. Maximize developer productivity.
 
 Sub goals include:
@@ -10,6 +10,9 @@ Sub goals include:
 * designer-oriented
 * minimize code (measured in tokens)
 * maximum extensibility at all levels
+* built on standards (CoffeeScript/Javascript and HTMLCanvas)
+
+### The Art.Suite
 
 The Suite consists of many libs that work together:
 
