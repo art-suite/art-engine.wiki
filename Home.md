@@ -11,7 +11,7 @@ Sub goals include:
 * minimize code (measured in tokens)
 * maximum extensibility at all levels
 
-The Suite consists of many libs that work together such as:
+The Suite consists of many libs that work together:
 
 * [Art.Foundation](https://github.com/Imikimi-LLC/art-foundation/wiki) - standard lib for javascript/coffeescript
 * [Art.Atomic](https://github.com/Imikimi-LLC/art-atomic/wiki) - point, rectangle, color, etc... classes
