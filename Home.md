@@ -1,4 +1,21 @@
-### What is ArtEngine?
+### What is the Art-Suite?
+
+A collection of tools, primarily ArtEngine, ArtReact and ArtFlux, with following purpose:
+
+1. One platform for writing Apps across the Web, Mobile-Web and 'native' Apps.
+2. Obsessively focused on developer productivity.
+
+The Suite consists of many libs that work together such as:
+
+* [Art.Foundation](https://github.com/Imikimi-LLC/art-foundation/wiki) - standard lib for javascript/coffeescript
+* [Art.Atomic](https://github.com/Imikimi-LLC/art-atomic/wiki) - point, rectangle, color, etc... classes
+* [Art.Canvas](https://github.com/Imikimi-LLC/art-canvas/wiki) - HTMLCanvas and WebGL abstractions
+* [Art.React](https://github.com/Imikimi-LLC/art-react/wiki) - React-style app development
+* [Art.Flux](https://github.com/Imikimi-LLC/art-flux/wiki) - Shared and Remote data management
+
+### What is the ArtEngine?
+
+The Art.Engine itself is the UI framework. It is roughly equivalent to the DOM. 
 
 > Design-oriented, extensible, composable app framework for Web and Mobile.
 
@@ -27,16 +44,6 @@ Both are based on Web standards.
 * Drawing is not extensible.
 * Element properties must all be strings
 * Requires three syntax-heavy "languages" to program: HTML, CSS, Javascript
-
-### The ArtEngine Suite
-
-The Art.Engine itself is the UI framework. It is roughly equivalent to the DOM. Several other libraries come together to make the entire system work:
-
-* [Art.Foundation](https://github.com/Imikimi-LLC/art-foundation/wiki) - standard lib for javascript/coffeescript
-* [Art.Atomic](https://github.com/Imikimi-LLC/art-atomic/wiki) - point, rectangle, color, etc... classes
-* [Art.Canvas](https://github.com/Imikimi-LLC/art-canvas/wiki) - HTMLCanvas and WebGL abstractions
-* [Art.React](https://github.com/Imikimi-LLC/art-react/wiki) - React-style app development
-* [Art.Flux](https://github.com/Imikimi-LLC/art-flux/wiki) - Shared and Remote data management
 
 ### ArtEngine.Wiki TOC
 
