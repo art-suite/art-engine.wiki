@@ -1,9 +1,7 @@
 
 ### What is the ArtEngine?
 
-The Art.Engine itself is the UI framework. It is roughly equivalent to the DOM. It primarily handles drawing the screen, laying out, animation and events.
-
-> Designer-oriented, extensible, composable app framework for Web and Mobile.
+The Art.Engine is the UI foundation of the Art-Suite. It is roughly equivalent to the DOM. It primarily handles screen drawing, layout, animation and UI-events.
 
 ### Why ArtEngine?
 
