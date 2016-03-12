@@ -24,9 +24,9 @@ Primary packages:
 
 Support packages:
 
-* [Neptune-Namespaces](https://github.com/Imikimi-LLC/neptune-namespaces/wiki) - Reduce code size with automatic namespaces generated from directory structures
-* [Art.Foundation](https://github.com/Imikimi-LLC/art-foundation/wiki) - standard lib for javascript/coffeescript
-* [Art.Atomic](https://github.com/Imikimi-LLC/art-atomic/wiki) - Atomic classes: Point, Rectangle, Color, etc...
-* [Art.Canvas](https://github.com/Imikimi-LLC/art-canvas/wiki) - HTMLCanvas and WebGL abstractions
-* [Art.Text](https://github.com/Imikimi-LLC/art-text/wiki) - HTMLCanvas based Text layout
-* [Art.Events](https://github.com/Imikimi-LLC/art-events/wiki) - Art.Engine's event system foundation
+* [Neptune-Namespaces](https://github.com/Imikimi-LLC/neptune-namespaces) - Reduce code size with automatic namespaces generated from directory structures
+* [Art.Foundation](https://github.com/Imikimi-LLC/art-foundation) - standard lib for javascript/coffeescript
+* [Art.Atomic](https://github.com/Imikimi-LLC/art-atomic) - Atomic classes: Point, Rectangle, Color, etc...
+* [Art.Canvas](https://github.com/Imikimi-LLC/art-canvas) - HTMLCanvas and WebGL abstractions
+* [Art.Text](https://github.com/Imikimi-LLC/art-text) - HTMLCanvas based Text layout
+* [Art.Events](https://github.com/Imikimi-LLC/art-events) - Art.Engine's event system foundation
