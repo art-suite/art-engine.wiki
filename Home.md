@@ -16,7 +16,7 @@ The Suite consists of many libs that work together such as:
 * [Art.Foundation](https://github.com/Imikimi-LLC/art-foundation/wiki) - standard lib for javascript/coffeescript
 * [Art.Atomic](https://github.com/Imikimi-LLC/art-atomic/wiki) - point, rectangle, color, etc... classes
 * [Art.Canvas](https://github.com/Imikimi-LLC/art-canvas/wiki) - HTMLCanvas and WebGL abstractions
-* [Art.Engine] - UI framework: drawing, layout, animation and events
+* [Art-Engine] - UI framework: drawing, layout, animation and events
 * [Art.React](https://github.com/Imikimi-LLC/art-react/wiki) - React-style app development
 * [Art.Flux](https://github.com/Imikimi-LLC/art-flux/wiki) - Shared and Remote data management
 
