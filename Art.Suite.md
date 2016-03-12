@@ -2,7 +2,7 @@
 
 A collection of tools with two main goals:
 
-1. One platform for writing Cloud-Enabled Apps across the Web, Mobile-Web and 'native' Apps.
+1. One platform for Cloud-Enabled Apps across Web, Mobile-Web and 'native' Apps.
 2. Maximize developer productivity.
 
 Sub goals include:
