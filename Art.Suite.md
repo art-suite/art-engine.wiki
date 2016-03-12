@@ -30,3 +30,4 @@ Support packages:
 * [Art.Canvas](https://github.com/Imikimi-LLC/art-canvas) - HTMLCanvas and WebGL abstractions
 * [Art.Text](https://github.com/Imikimi-LLC/art-text) - HTMLCanvas based Text layout
 * [Art.Events](https://github.com/Imikimi-LLC/art-events) - Art.Engine's event system foundation
+* [Art.Engine.Remote](https://github.com/Imikimi-LLC/art-engine-remote/wiki) - support for running ArtReact and ArtFlux in a webworker
