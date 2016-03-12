@@ -7,9 +7,7 @@ The Art.Engine itself is the UI framework. It is roughly equivalent to the DOM. 
 
 ### Why ArtEngine?
 
-HTML vs ArtEngine
-
-Both are based on Web standards.
+No native framework is available cross platform. Javascript is the only language that runs in a web browser. That leaves only two options: use the DOM as the UI framework or do it from scratch using the HTMLCanvas. The ArtEngine is based on the latter.
 
 ##### ArtEngine
 * Designed for apps
@@ -21,7 +19,7 @@ Both are based on Web standards.
 * Element properties can be strings, numbers, arrays, JSON-structures or custom types like Art-Atomics.
 * Entire apps can be written in pure, syntax-light CoffeeScript.
 
-##### HTML/DOM/CSS
+##### vs HTML/DOM/CSS
 * Designed for documents
 * Contains decades of obsolete features
 * Elements are leaky. Any element can escape all its enclosing elements. Any element's layout can effect all parent or children elements without parents or children having any say.
