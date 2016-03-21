@@ -11,6 +11,7 @@ The Art.Engine is the UI foundation of the [Art.Suite](https://github.com/Imikim
   * [[Element Properties]]
   * [[Element Events]]
 * [[Elements]]
+  - [[CanvasElement]]
   - [[RectangleElement]]
   - [[ShapeElement]]
   - [[TextElement]]
