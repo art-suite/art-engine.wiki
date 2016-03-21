@@ -1,7 +1,6 @@
-There is no UI framework that works well on iOS, Android, Windows, OSX and Web. Targeting the web restricts the language choice to Javascript. That leaves only two options for UI framework: the DOM or a custom solution using HTML5 Canvas. The ArtEngine is a custom UI framework designed from the ground up for app development. The primary goals are:
+There is no UI framework that works well on iOS, Android, Windows, OSX and Web. Targeting the web restricts the language choice to Javascript. That leaves only two options for UI framework: the DOM or a custom solution using HTML5 Canvas. The ArtEngine is a custom UI framework designed from the ground up for app development. 
 
-* Programmer productivity
-* Designer control
+See [Art.Suite](https://github.com/Imikimi-LLC/art-suite/wiki) for overall project goals.
 
 ### ArtEngine vs HTML
 
