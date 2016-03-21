@@ -2,3 +2,5 @@ Everything in ArtEngine centers around Elements. In particular, all Elements inh
 
 * [[Element Properties]]
 * [[Element Events]]
+* [[Element Geometry]]
+* [[Element Layout]]
