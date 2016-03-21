@@ -2,7 +2,7 @@
 
 The Art.Engine is the UI foundation of the [Art.Suite](https://github.com/Imikimi-LLC/art-suite/wiki). It is roughly equivalent to the DOM. It primarily handles screen drawing, layout, animation and UI-events.
 
-### ArtEngine.Wiki TOC
+### Contents
 
 * [[Why Art.Engine]]
 * [[Element]]
