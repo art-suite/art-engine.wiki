@@ -1,1 +1,0 @@
-moved: https://github.com/Imikimi-LLC/art-suite/wiki
