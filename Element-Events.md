@@ -40,3 +40,18 @@ supported, but haven't been tested in a LONG time... may need updating
 * dragEnter
 * dragLeave
 * drop
+
+### Family Events
+
+* parentChanged 
+  - props: parent, oldParent
+* rootElementChanged 
+  - props: rootElement, oldRootElement
+
+### Misc
+
+* sizeChanged 
+  - props: oldSize, size
+* absMatriciesChanged 
+* ready 
+  - element props changed and have now been updated
