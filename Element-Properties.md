@@ -21,7 +21,7 @@ This page covers the core properties for Art.Engine.Element. Other Element types
 ### Events
 
 * **pointerEventPriority**
-* **receivePointerEvents** - 'never', 'inLogicalArea', 'inPaddedArea', or 'passToChildren'
+* **receivePointerEvents** - 'never', 'inLogicalArea', 'inPaddedArea', or 'passToChildren' (default: 'inLogicalArea')
 
 ### Animation
 
