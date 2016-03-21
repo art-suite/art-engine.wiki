@@ -6,7 +6,7 @@
 * [[Shape Element Properties]]
 * **text** - the text string to render
 * Layout properties
-   - **leading** - number multiplied by **fontSize** (default: 1.25)
+   - **leading** - number. Spacing from one line to the next = **fontSize** * **leading** (default: 1.25)
    - **align** - legal Art.Atomic.Point values (default: 'left')
    - **layoutMode** - 'textual', 'textualBaseline', 'tight' or 'tight0' (default: 'textualBaseline')
    - **overflow** - 'visible','clipped' or 'ellipsis' (default: 'ellipsis')
