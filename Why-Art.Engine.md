@@ -1,8 +1,3 @@
-
-### What is the ArtEngine?
-
-The Art.Engine is the UI foundation of the [[Art.Suite]]. It is roughly equivalent to the DOM. It primarily handles screen drawing, layout, animation and UI-events.
-
 ### Why ArtEngine?
 
 No native framework is available cross platform. Javascript is the only language that runs in a web browser. That leaves only two options: use the DOM as the UI framework or do it from scratch using the HTMLCanvas. The ArtEngine is based on the latter.
