@@ -6,12 +6,12 @@
 * [[Shape Element Properties]]
 * **text** - the text string to render
 * Layout properties
-   - **leading** - number (default: 1.25)
+   - **leading** - number multiplied by **fontSize** (default: 1.25)
    - **align** - legal Art.Atomic.Point values (default: 'left')
    - **layoutMode** - 'textual', 'textualBaseline', 'tight' or 'tight0' (default: 'textualBaseline')
    - **overflow** - 'visible','clipped' or 'ellipsis' (default: 'ellipsis')
    - **maxLines** - number (default: null)
-* Font properties:
+* Font properties: (see: [css font properties](https://developer.mozilla.org/en-US/docs/Web/CSS/font))
      - **fontStyle**   - 'normal'
      - **fontVariant** - 'normal'
      - **fontWeight**  - 'normal'
