@@ -8,7 +8,7 @@
     - array of color and positions: [{n: 0, c: "red"}, {n: .75, c: "blue"}, {n: 1, c: "green"}`
   - Note: any legal Art.Atomic.Color color-value can be provided
 * **from/to** 
-  - (point) gradient start/end locations respectivly
+  - (point) gradient start/end locations respectively
   - defaults: 
     - `from: 'topLeft' # point(0)`
     - `to: 'bottomLeft' # point(0, 1)`
