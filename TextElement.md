@@ -1,1 +1,20 @@
 * all things text
+
+### Properties
+
+* [[Element Properties]]
+* [[Shape Element Properties]]
+* **text** - the text string to render
+* Layout properties
+   - leading - number (default: 1.25)
+   - align - legal Art.Atomic.Point values (default: 'left')
+   - layoutMode: 'textual', 'textualBaseline', 'tight' or 'tight0' (default: 'textualBaseline')
+   - overflow: 'visible','clipped' or 'ellipsis' (default: 'ellipsis')
+   - maxLines - number (default: null)
+* Font properties:
+     - fontStyle   - 'normal'
+     - fontVariant - 'normal'
+     - fontWeight  - 'normal'
+     - fontSize    - 16
+     - fontFamily  - 'Times'
+
