@@ -15,12 +15,12 @@ There is no UI framework that works well on iOS, Android, Windows, OSX and Web. 
 * Element properties can be strings, numbers, arrays, JSON-structures or custom types like Art-Atomics.
 * Entire apps can be written in pure, syntax-light CoffeeScript.
 
-##### vs HTML/DOM/CSS
+##### HTML/DOM/CSS
 * Designed for documents
 * Contains decades of obsolete features
 * Elements are leaky. Any element can escape all its enclosing elements. Any element's layout can effect all parent or children elements without parents or children having any say.
 * Layout is unpredictable and not extensible.
 * CSS Styles are leaky, limited, and non-extensible
 * Drawing is not extensible.
-* Element properties must all be strings
+* Element properties must be strings
 * Requires three syntax-heavy "languages" to program: HTML, CSS, Javascript
