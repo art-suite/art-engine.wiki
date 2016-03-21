@@ -9,7 +9,7 @@
 * [[TextElement]]
 * [[ShapeElement]]
 
-### Shape-Draw Elements
+### [[Shape Drawing Elements]]
 
 * [[FillElement]]
 * [[OutlineElement]]
