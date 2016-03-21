@@ -21,30 +21,3 @@ No native framework is available cross platform. Javascript is the only language
 * Drawing is not extensible.
 * Element properties must all be strings
 * Requires three syntax-heavy "languages" to program: HTML, CSS, Javascript
-
-### ArtEngine.Wiki TOC
-
-* [[Element Geometry]]
-* [[Element Layout]]
-* [[Element]]
-* [[Elements]]
-* [[Events]]
-* [[Dev Tools]]
-* [[More Pros and Cons]]
-
-### Where to Start
-
-Though you can write apps in the ArtEngine directly, the preferred method is to use ArtReact and ArtFlux. To get started, follow the instructions for the ArtReact Boiler Plate app: 
-
-* https://github.com/Imikimi-LLC/art-react-boiler_plate
-
-Since the documentation is far from complete at this time, we recommend learning directly from the code. All the Art* libraries are well tested. Running and examining their tests is the most definitive documentation. 
-
-A more example-based way to learn about the Art-Apps is to look at the ArtEngine and ArtReact demos:
-
-* https://github.com/Imikimi-LLC/art-engine-demos
-* https://github.com/Imikimi-LLC/art-react-demos
-
-Last, you can just dive in and start an app. A good place to start is to clone the ArtReact boiler-plate application:
-
-* https://github.com/Imikimi-LLC/art-react-boiler_plate
