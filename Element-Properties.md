@@ -21,7 +21,7 @@ This page covers the core properties for Art.Engine.Element. Other Element types
 
 ### Events
 
-* **pointerEventPriority**
+* **pointerEventPriority** - number (default: 0) When a pointer (or mouse) event happens, all elements geometrically under the event location are put in an array. The primary sort is pointerEventPriority, the secondary sort prioritizes parents over children.
 * **receivePointerEvents** - 'never', 'inLogicalArea', 'inPaddedArea', or 'passToChildren' (default: 'inLogicalArea')
 
 ### Animation
