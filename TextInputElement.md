@@ -1,0 +1,1 @@
+* Synchronizes a dom <input> element overlay for text input.
