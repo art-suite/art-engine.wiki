@@ -12,7 +12,7 @@
 
 # Shape Elements
 
-### Rectangle
+### RectangleElement
 
 * draw rectangle. radius property for rounded corners 
 
@@ -20,7 +20,7 @@
 
 * all things text
 
-### CustomShapeElement
+### ShapeElement
 
 * allows you to describe a custom vector shape to present on screen.
 
@@ -30,11 +30,11 @@
 * If a shape has children, it won't draw anything itself. 
 * Instead, add one or more of the following children to draw the shape:
 
-### Fill
+### FillElement
 
 * fill a shape
 
-### Outline         
+### OutlineElement        
 
 * draw a shape's outline
 
@@ -46,13 +46,13 @@
   * Apply a pixel-level filter.
   * Draw the resulting bitmap to screen with a transformation matrix.
 
-### Blur            
+### BlurElement          
 
-### Shadow          
+### ShadowElement     
 
 # Specialty Elements
 
-### Bitmap
+### BitmapElement
 
 * Draw an image on screen.
 * The image can be provided in many ways:
@@ -67,6 +67,6 @@
 
 This element is powerful in that it supports an easy way to scroll through an infinite amount of content.
 
-### TextInput       
+### TextInputElement       
 
 * Synchronizes a dom <input> element overlay for text input.
