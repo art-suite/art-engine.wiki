@@ -2,7 +2,10 @@
 
 ### Properties
 
-See: [[Element Properties]] for basic props.
+See: 
+
+* [[Element Properties]]
+* [[Shape Element Properties]]
 
 * **radius** 
   - rounded corners in pixels. 
