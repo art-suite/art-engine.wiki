@@ -14,9 +14,10 @@ This page covers the core properties for Art.Engine.Element. Other Element types
 
 ### Drawing
 
-* **opacity**
-* **compositeMode**
-* **clip**
+* **visible** - boolean (default: true) If not visible, it is as-if the element doesn't exist. It isn't included in layout. It isn't drawn.
+* **opacity** - number between 0 and 1 (default: 1) If an element is **visible** and has **opacity** = 0, it will be included in layout, but it won't be drawn.
+* **compositeMode** - 'add', 'normal', 'target_alphamask', 'alphamask', 'destover', 'sourcein', 'inverse_alphamask', 'targetAlphamask', 'destOver', 'sourceIn', 'replace' or 'inverseAlphamask'
+* **clip** - boolean (default: false)
 
 ### Events
 
