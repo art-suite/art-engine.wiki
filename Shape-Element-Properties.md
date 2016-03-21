@@ -18,9 +18,8 @@
     - `1 -> point 1, 1`
     - `[1, 2] -> point 1, 2`
     - `x: 1, y: 2 -> point 1, 2`
-* **to** - (point) gradient's end location, multiplied by Element's size (e.g. point(1) is the lower-right corner)
 * **shadow**
-  - **color**
-  - **offsetY**
-  - **offsetX**
-  - **blur**
+  - **color** - legal Art.Atomic.Color values
+  - **offsetY** - number
+  - **offsetX** - number
+  - **blur** - number
