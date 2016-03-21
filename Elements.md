@@ -22,12 +22,6 @@
 
 ### Filters
 
-* All filters share the same base-class (Filter) with the following purpose:
-* On Draw:
-  * Take the pixel-data of a parent or grand-parent.
-  * Apply a pixel-level filter.
-  * Draw the resulting bitmap to screen with a transformation matrix.
-
 * [[BlurElement]]
 * [[ShadowElement]]
 
