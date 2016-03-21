@@ -7,6 +7,8 @@ The Art.Engine is the UI foundation of the [Art.Suite](https://github.com/Imikim
 * [[Why Art.Engine]]
 * [[Element Geometry]]
 * [[Element Layout]]
+* [[Element Properties]]
+* [[Element Events]]
 * [[Element]]
 * [[Elements]]
 * [[Events]]
