@@ -5,6 +5,7 @@ This page covers the core properties for Art.Engine.Element. Other Element types
 * **cursor** - set the mouse cursor when mouse is over the element
 * **userProperties** - can be set to whatever you want and read back later
 * **cacheDraw** - if true, attempts to keep a cache of the drawn element. Can be a significant performance enhancement if used judiciously.
+* **on** - event handlers map
 
 ### Family
 
