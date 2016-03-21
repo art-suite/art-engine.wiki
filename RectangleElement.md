@@ -6,4 +6,4 @@ See: [[Element Properties]] for basic props.
 
 * **radius** 
   - rounded corners in pixels. 
-  - radius is capped at: `min(width, height) / 2`
+  - radius is dynamically capped at: `min(width, height) / 2`
