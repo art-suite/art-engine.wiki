@@ -1,3 +1,5 @@
+This page covers the core events for Art.Engine.Element. Other Element types may have their own custom events.
+
 ### PointerEvents
 
 > NOTE: pointer* events happen with touches or mice when buttons are down. mouse* events only happen on PCs with the mouse moves with no button down.
@@ -32,7 +34,7 @@ There are various events which fire in response to changes of state in the AIM.
 
 ### File-Drop Events
 
-supported, but haven't been tested in a LONG while... may need updating
+supported, but haven't been tested in a LONG time... may need updating
 
 * dragOver
 * dragEnter
