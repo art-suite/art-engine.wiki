@@ -5,5 +5,5 @@
 * [[Element Properties]]
 * [[Shape Element Properties]]
 * **radius** 
-  - rounded corners in pixels. 
+  - radius of rounded corners (default: 0)
   - radius is dynamically capped at: `min(width, height) / 2`
