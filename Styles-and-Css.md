@@ -30,7 +30,7 @@ module.exports = createComponentFactory
       text: "Hello, world!"
 ```
 
-## A Proposal for Replacing CSS for HTML
+## SSS - Simplified Style Sheets, a Proposal for replacing CSS
 
 #### CSS Shortcomings
 
@@ -41,6 +41,40 @@ CSS has two major problems:
 
 I have a proposal for dramatically simplifying CSS while enhancing it's core purpose of reducing code repetition. Before I get started, I want to state that I think this is still inferior to the pure-code solution I use in the Art.Suite, but it is close.
 
-#### SSS - Simplified Style Sheets, a Proposal
+#### Extracting CSS from HTML5
 
-1 - 
+Let's start by discarding all of CSS *except* for the properties themselves. All the HTML5 style-attributes that actually effect how a page is presented and interacted with stay. All notions of 'classes,' 'cascading,' and '.css' files is discarded. All that is left is the 'style' property and all those style HTML5 style-attributes.
+
+#### Abstract - the Core Ideas
+
+SSS adds to HTML5 (minus CSS) this minimal set of concepts:
+
+* <style> tags and SSS files
+  * both contain zero or more SSS class definitions
+* SSS class definitions consist of:
+  * a case-insensitive name
+  * zero or more style-attributes with values
+  * zero or more mixins, which are by-name references to other classes 
+* HTML5 element attributes
+  * class: zero or more classes specified in their class property (looks just like CSS)
+  * style: zero or more style-attributes with values (looks just like CSS)
+
+Computing Styles:
+
+* definition: 'merge' is a special action that takes two or more concrete lists of style-attributes with values and outputs a new list. The current CSS merge rules should suffice. When merging lists, the later lists have priority over the former.
+* classes: Each class represents a concrete list of style-attributes. A class may have multiple definitions. All definitions for the same-named class are gather together resolved into a concrete list as follows:
+  * merge all-mixins-from-definitions-in-listed-order, all-style-attributes-from-all-definitions-in-listed-order
+
+
+  * all classes listed are merged together and, combined with the element-type's default style-attributes and style-attributes defined in the style values FULLY define all style-attributes
+* all definitions of classes with the same name are merged together
+* 
+
+* default styles for HTML5 elements, by type
+  * all HTML5 element types are reserved (div, span, a, etc...)
+  * every element has a default style
+  * you can extend that style by defining a class with the element's type as its name
+
+#### SSS Classes
+
+
