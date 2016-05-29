@@ -61,17 +61,33 @@ SSS adds to HTML5 (minus CSS) this minimal set of concepts:
 
 Computing Styles:
 
-* definition: 'merge' is a special action that takes two or more concrete lists of style-attributes with values and outputs a new list. The current CSS merge rules should suffice. When merging lists, the later lists have priority over the former.
-* classes: Each class represents a concrete list of style-attributes. A class may have multiple definitions. All definitions for the same-named class are gather together resolved into a concrete list as follows:
-  * merge all-mixins-from-definitions-in-listed-order, all-style-attributes-from-all-definitions-in-listed-order
-* Elements: Each HTML element has a concrete list of style-attributes which is resolved as follows:
-  * if no classes are specified, the class property is set to the name of the element
-  * merge: all-classes-in-listed-order, style-property-attribute-list
+```coffeescript
+###
+Takes many style-maps and merges them down to one. Right-most style-maps have priority. Merge styles using the same rules as CSS.
+###
+merge = (styleMaps...) -> styleMap
+```
+
+* classes: Each class represents a concrete list of style-attributes. A class may have multiple definitions. All definitions for the same-named class are gathered together resolved into a concrete list as follows:
+  * merge 
+    - all mixed in calsses from all definitions in source-order
+    - the style-map from each definition in source-order
+* Elements: Each HTML element has a concrete style-map which is resolved as follows:
+  * If the element's class property is not set or blank, it is set to the class for the element's type.
+  * merge
+    - the default style values for the element's type
+    - the style-map for each class in source-order
+    - the style property's style-map
 
 Default Styles for Elements:
 
 * Each element has a default class which is the same name as the element type
-
+* These Element-Type-Styles can be extended just like any other class.
+* Given the rules above, note how this applies:
+  * `<div/>` style-map is the `div` class with any extensions
+  * `<div class='foo'/>` style-map is the default style-map for `div` merged with class `foo`
+  * `<div class='div foo'/>` style-map is the `div` class with extensions merged with class `foo`
+ 
 #### SSS Classes
 
 
