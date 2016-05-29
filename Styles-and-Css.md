@@ -43,7 +43,7 @@ I have a proposal for dramatically simplifying CSS while enhancing it's core pur
 
 #### Extracting CSS from HTML5
 
-Let's start by discarding all of CSS *except* for the properties themselves. All the HTML5 style-attributes that actually effect how a page is presented and interacted with stay. All notions of 'classes,' 'cascading,' and '.css' files is discarded. All that is left is the 'style' property and all those style HTML5 style-attributes.
+Let's start by discarding all of CSS *except* the properties themselves. All the HTML5 style-attributes that actually effect how a page is presented and interacted with stay. All notions of 'classes,' 'cascading,' and '.css' files is discarded. All that is left is the 'style' property and all those style HTML5 style-attributes.
 
 #### Abstract - the Core Ideas
 
@@ -63,14 +63,16 @@ Computing Styles:
 
 ```coffeescript
 ###
-Takes many style-maps and merges them down to one. Right-most style-maps have priority. Merge styles using the same rules as CSS.
+Takes many style-maps and merges them down to one. Right-most 
+style-maps have priority. Merge styles using the same rules 
+as CSS.
 ###
 merge = (styleMaps...) -> styleMap
 ```
 
 * classes: Each class represents a concrete list of style-attributes. A class may have multiple definitions. All definitions for the same-named class are gathered together resolved into a concrete list as follows:
   * merge 
-    - all mixed in calsses from all definitions in source-order
+    - all mixed in classes from all definitions in source-order
     - the style-map from each definition in source-order
 * Elements: Each HTML element has a concrete style-map which is resolved as follows:
   * If the element's class property is not set or blank, it is set to the class for the element's type.
