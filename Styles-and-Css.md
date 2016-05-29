@@ -64,16 +64,13 @@ Computing Styles:
 * definition: 'merge' is a special action that takes two or more concrete lists of style-attributes with values and outputs a new list. The current CSS merge rules should suffice. When merging lists, the later lists have priority over the former.
 * classes: Each class represents a concrete list of style-attributes. A class may have multiple definitions. All definitions for the same-named class are gather together resolved into a concrete list as follows:
   * merge all-mixins-from-definitions-in-listed-order, all-style-attributes-from-all-definitions-in-listed-order
+* Elements: Each HTML element has a concrete list of style-attributes which is resolved as follows:
+  * if no classes are specified, the class property is set to the name of the element
+  * merge: all-classes-in-listed-order, style-property-attribute-list
 
+Default Styles for Elements:
 
-  * all classes listed are merged together and, combined with the element-type's default style-attributes and style-attributes defined in the style values FULLY define all style-attributes
-* all definitions of classes with the same name are merged together
-* 
-
-* default styles for HTML5 elements, by type
-  * all HTML5 element types are reserved (div, span, a, etc...)
-  * every element has a default style
-  * you can extend that style by defining a class with the element's type as its name
+* Each element has a default class which is the same name as the element type
 
 #### SSS Classes
 
