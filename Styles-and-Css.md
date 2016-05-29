@@ -45,14 +45,10 @@ I have a proposal for dramatically simplifying CSS while enhancing it's core pur
 
 #### Extracting CSS from HTML5
 
-Let's start by discarding all of CSS *except* the properties themselves. All the HTML5 style-attributes that actually effect how a page is presented and interacted with stay. All notions of 'classes,' 'cascading,' and '.css' files is discarded. All that is left is the 'style' property and all those style HTML5 style-attributes.
+Discarding all of CSS *except* the properties themselves. All the HTML5 style-attributes that actually effect how a page is presented and interacted with stay. All notions of 'classes,' 'cascading,' and '.css' files is discarded. All that is left is the 'style' property and all those style HTML5 style-attributes.
 
-#### Abstract - the Core Ideas
+#### A Simple Class System
 
-SSS adds to HTML5 (minus CSS) this minimal set of concepts:
-
-* style tags and SSS files
-  * both contain zero or more SSS class definitions
 * SSS class definitions consist of:
   * a case-insensitive name
   * zero or more style-attributes with values
@@ -61,37 +57,24 @@ SSS adds to HTML5 (minus CSS) this minimal set of concepts:
   * class: zero or more classes specified in their class property (looks just like CSS)
   * style: zero or more style-attributes with values (looks just like CSS)
 
-Computing Styles:
+Computing styles is simple, explicit and easy to reason about:
 
 ```coffeescript
-###
-Takes many style-maps and merges them down to one. Right-most 
-style-maps have priority. Merge styles using the same rules 
-as CSS.
-###
-merge = (styleMaps...) -> styleMap
+# cssMerge uses the existing rules for merging two lists of style attributes.
+cssMerge = (styleA, styleB) -> mergedStyle
+
+merge = (styleMaps...) ->
+  styleMap = {}
+  for map in compactFlatten styleMaps
+    cssMerge styleMap, map 
+  styleMap
+
+classes = {}
+defineClass = (name, mixinClassNames, styleMap) ->
+  mixinStyleMaps = (classes[className] for className in mixinClassNames)
+  classes[name] = merge mixinStyleMaps, styleMap
+
+computeElementStyle = (elementType, classNames, styleMap) ->
+  classStyleMaps = (classes[className] for className in classNames)
+  merge defaultStyles[elementType], classStyleMaps, styleMap
 ```
-
-* classes: Each class represents a concrete list of style-attributes. A class may have multiple definitions. All definitions for the same-named class are gathered together resolved into a concrete list as follows:
-  * merge 
-    - all mixed in classes from all definitions in source-order
-    - the style-map from each definition in source-order
-* Elements: Each HTML element has a concrete style-map which is resolved as follows:
-  * If the element's class property is not set or blank, it is set to the class for the element's type.
-  * merge
-    - the default style values for the element's type
-    - the style-map for each class in source-order
-    - the style property's style-map
-
-Default Styles for Elements:
-
-* Each element has a default class which is the same name as the element type
-* These Element-Type-Styles can be extended just like any other class.
-* Given the rules above, note how this applies:
-  * `<div/>` style-map is the `div` class with any extensions
-  * `<div class='foo'/>` style-map is the default style-map for `div` merged with class `foo`
-  * `<div class='div foo'/>` style-map is the `div` class with extensions merged with class `foo`
-
-#### SSS Classes
-
-
