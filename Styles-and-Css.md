@@ -49,7 +49,7 @@ Let's start by discarding all of CSS *except* for the properties themselves. All
 
 SSS adds to HTML5 (minus CSS) this minimal set of concepts:
 
-* <style> tags and SSS files
+* style tags and SSS files
   * both contain zero or more SSS class definitions
 * SSS class definitions consist of:
   * a case-insensitive name
