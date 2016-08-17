@@ -19,24 +19,24 @@ This page needs diagrams! But the basics are here.
 ### Layout Property Examples
 
 ```coffeescript
-# elements with location:0 and size == parent.size, the defaults
+# elements with location: 0 and size == parent.size (these are the default values for location and size)
 new Element 
-new Element size: ps:1
-new Element location: 0, size: ps:1
-new Element size: ww:1, hh:1
+new Element size: ps: 1
+new Element location: 0, size: ps: 1
+new Element size: ww: 1, hh: 1
 new Element 
-  location: x:0, y:0
-  size: ww:1, hh:1
+  location: x: 0, y: 0
+  size: ww: 1, hh: 1
 
-# element with centered within its parent with width == height == 250
+# element centered within their parent's area and width == height == 250
 new Element 
-  axis:.5
+  axis: "centerCenter"
   location: ps: .5
   size: 250
 new Element 
-  axis:.5
-  layout: xw:.5, yh:.5
-  size: w:250, h:250
+  axis: "centerCenter
+  layout: xw: .5, yh: .5
+  size: w: 250, h: 250
 
 # element with location: point(10, 20) and size: point(30, 40)
 new Element 
