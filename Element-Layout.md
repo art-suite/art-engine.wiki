@@ -117,15 +117,6 @@ hch:                      ych
 
 width:                    x
 height:                   y
-width_parentWidth:        xpw
-height_parentHeight:      yph
-width_childrenWidth:      xcw
-height_childrenHeight:    ych
-
-x_parentWidth:            xpw
-y_parentHeight:           yph
-x_childrenWidth:          xcw
-y_childrenHeight:         ych
 ```
 
 ### childrenLayout and inFlow Properties
