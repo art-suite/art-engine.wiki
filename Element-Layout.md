@@ -79,8 +79,8 @@ size: "1, 2"        # x = 1, y = 2
 ```
 
 Layout is an arbitrary function based on ps (parent-size) and cs (children-size) returning a point.
-Note, this is the least efficient option UNLESS the function directly returns ps or cs.
-Why? Otherwise you are creating new points each time the function is called.
+
+Note, this is the least efficient option UNLESS the function directly returns ps or cs. Why? The function must return a new point every time it is called. The performance hit is small, but may matter for complex UI. The more efficient way to implement the layout functions is to specify the `x:` and `y:` layout functions separately as illustrated below. All the other 'preset' layout options below generate x and y layout functions.
 
 #### Dynamic Layout expressed as an options object
 
