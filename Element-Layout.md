@@ -35,7 +35,7 @@ new Element
   location: ps: .5
   size: 250
 new Element 
-  axis: "centerCenter
+  axis: "centerCenter"
   layout: xw: .5, yh: .5
   size: w: 250, h: 250
 
