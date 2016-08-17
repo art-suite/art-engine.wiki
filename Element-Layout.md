@@ -86,28 +86,28 @@ Note, this is the least efficient option UNLESS the function directly returns ps
 
 ```coffeescript
 # layoutX = x if isFunction x
-x:         (ps, cs) -> Number
+x:                        (ps, cs) -> Number
 
-# layoutX is the sum of:
-x:         k # -> k
-xpw:       k # -> k * ps.w
-xcw:       k # -> k * cs.w
-plus:      k # -> k
-ps:        k # -> k * ps.w
-cs:        k # -> k * cs.w
+# otherwise, layoutX is the sum of:
+x:                        k # -> k
+xpw:                      k # -> k * ps.w
+xcw:                      k # -> k * cs.w
+plus:                     k # -> k
+ps:                       k # -> k * ps.w
+cs:                       k # -> k * cs.w
 
 # layoutY = y if isFunction y
-y:         (ps, cs) -> Number
+y:                        (ps, cs) -> Number
 
-# layoutY is the sum of:
-y:         k # -> k
-yph:       k # -> k * ps.h
-ych:       k # -> k * cs.h
-plus:      k # -> k
-ps:        k # -> k * ps.h
-cs:        k # -> k * cs.h
+# otherwise, layoutY is the sum of:
+y:                        k # -> k
+yph:                      k # -> k * ps.h
+ych:                      k # -> k * cs.h
+plus:                     k # -> k
+ps:                       k # -> k * ps.h
+cs:                       k # -> k * cs.h
 
-# Aliases
+# aliases
 w:                        x
 h:                        y
 wpw:                      xpw
