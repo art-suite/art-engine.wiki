@@ -44,8 +44,8 @@ new Element
   location: point 10, 20
   size:     point 30, 40
 new Element 
-  location: x:10, y:20
-  size:     w:30, y:40
+  location: x: 10, y: 20
+  size:     w: 30, y: 40
 
 # element which resizes with children
 new Element size: cs: 1
@@ -78,7 +78,7 @@ size: "1, 2"        # x = 1, y = 2
 (ps, cs) -> Point or Number
 ```
 
-Layout is an abitrary function based on ps (parent-size) and cs (children-size) returning a point.
+Layout is an arbitrary function based on ps (parent-size) and cs (children-size) returning a point.
 Note, this is the least efficient option UNLESS the function directly returns ps or cs.
 Why? Otherwise you are creating new points each time the function is called.
 
