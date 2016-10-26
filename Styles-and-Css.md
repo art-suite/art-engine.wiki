@@ -17,7 +17,9 @@ A popular term for reducing repetition in code is "DRY" - "don't repeat yourself
 
 #### ArtEngine 'Styles'
 
-ArtEngine has no special support for styles. Instead, you get access to the full power of Javascript, all the Art libraries and any other Javascript library you desire. There is, however, one small feature in ArtReact which makes using "styles" elegant and simple. When constructing a Component or VirtualElement you can pass in more than one properties object. The constructor will merge all the properties together. 
+ArtEngine has no special support for styles. Instead, you get access to the full power of Javascript, all the Art libraries and any other Javascript library you desire. ArtReact, however, has one important, small feature which makes using "styles" elegant and simple:
+
+- When constructing a Component or VirtualElement you can pass in one or more properties object. The constructor will merge all the properties together. 
 
 For example:
 
