@@ -1,6 +1,7 @@
 
 ### More Pros and Cons: HTML vs ArtEngine
 
+##### Pros - Styles that make sense for apps
 
 [[Styles and Css]]
 
