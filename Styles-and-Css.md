@@ -8,6 +8,7 @@ A popular term for reducing repetition in code is "DRY" - "don't repeat yourself
 
 #### The Correct Way to Handle Common Element Properties (i.e. “styles”)
 
+- Use a real programming language (JavaScript counts)
 - Don’t abstract until you need to (YAGNI).
 - Once you have repetition, move the repeated code into a single location and re-use it. 
   - Basically, create a “style” module or class. 
