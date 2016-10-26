@@ -4,7 +4,7 @@ CSS consists of two major parts. The first is a whole bunch of new properties fo
 
 #### CSS's Whole Point is to be DRY, but it's still a sad, little Swamp-Monster
 
-A popular term for reducing repetition in code is "DRY" - "don't repeat yourself." In programing languages, we have a whole host of tools, refined over decades to achieve this exact goal in the most powerful ways known: functions, objects, modules, arrays, etc... CSS is a terrible abstraction for reducing repetition. It is leaky, non-composable, and global to just name a few problems. These failures which would be universally shunned if they were in a programming language.
+A popular term for reducing repetition in code is "DRY" - "don't repeat yourself." In programing languages, we have a whole host of tools, refined over decades to achieve this exact goal in the most powerful ways known: functions, objects, modules, arrays, etc... CSS is a terrible abstraction for reducing repetition. It is leaky, non-composable, and global to just name a few problems. These failures would be universally shunned if they were in a programming language.
 
 The correct way to handle “styles” (i.e. common properties across elements) is to:
 
