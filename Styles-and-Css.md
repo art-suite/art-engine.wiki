@@ -6,7 +6,7 @@ CSS consists of two major parts. The first is a whole bunch of new properties fo
 
 A popular term for reducing repetition in code is "DRY" - "don't repeat yourself." In programing languages, we have a whole host of tools, refined over decades to achieve this exact goal in the most powerful ways known: functions, objects, modules, arrays, etc... CSS is a terrible abstraction for reducing repetition. It is leaky, non-composable, and global to just name a few problems. These failures would be universally shunned if they were in a programming language.
 
-The correct way to handle “styles” (i.e. common properties across elements):
+#### The Correct Way to Handle Common Element Properties (i.e. “styles”)
 
 - Don’t abstract until you need to (YAGNI).
 - Once you have repetition, move the repeated code into a single location and re-use it. 
