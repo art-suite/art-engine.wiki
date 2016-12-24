@@ -110,8 +110,8 @@ cs:                       k # -> k * cs.h
 # aliases
 w:                        x
 h:                        y
-hh:                       hph
-ww:                       wpw
+hh:                       yph
+ww:                       xpw
 wpw:                      xpw
 hph:                      yph
 wcw:                      xcw
