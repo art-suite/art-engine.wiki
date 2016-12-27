@@ -86,39 +86,44 @@ Note, this is the least efficient option UNLESS the function directly returns ps
 
 ```coffeescript
 # layoutX = x if isFunction x
-x:                        (ps, cs) -> Number
+x:      (parentSize, childrenSize) -> Number
 
 # otherwise, layoutX is the sum of:
-x:                        k # -> k
-xpw:                      k # -> k * ps.w
-xcw:                      k # -> k * cs.w
-plus:                     k # -> k
-ps:                       k # -> k * ps.w
-cs:                       k # -> k * cs.w
+x:      a         # a
+xpw:    b         # b * parentSize.width
+xcw:    c         # c * childrenSize.width
+plus:   d         # d
+ps:     e         # e * parentSize.width
+cs:     f         # f * childrenSize.width
 
+# a, b, c, d, e, f all default to 0
+```
+
+```coffeescript
 # layoutY = y if isFunction y
-y:                        (ps, cs) -> Number
+y:      (parentSize, childrenSize) -> Number
 
 # otherwise, layoutY is the sum of:
-y:                        k # -> k
-yph:                      k # -> k * ps.h
-ych:                      k # -> k * cs.h
-plus:                     k # -> k
-ps:                       k # -> k * ps.h
-cs:                       k # -> k * cs.h
+y:      a         # a
+yph:    b         # b * parentSize.height
+ych:    c         # c * childrenSize.height
+plus:   d         # d
+ps:     e         # e * parentSize.height
+cs:     f         # f * childrenSize.height
 
+# a, b, c, d, e, f all default to 0
+```
+
+```coffeescript
 # aliases
-w:                        x
-h:                        y
-hh:                       yph
-ww:                       xpw
-wpw:                      xpw
-hph:                      yph
-wcw:                      xcw
-hch:                      ych
+x, w, width    
+y, h, height
 
-width:                    x
-height:                   y
+xw, xpw, ww, wpw
+yh, yph, hh, hph
+
+xcw, wcw
+ycw, hch
 ```
 
 ### childrenLayout and inFlow Properties
