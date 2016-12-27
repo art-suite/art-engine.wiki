@@ -2,6 +2,11 @@
 
 Be sure to read and understand [[Element Geometry]].
 
+Notes:
+
+* Units are always 'points' (pts). On normal screens, 1pt == 1pixel. On Apple Retina screens, 1pt == 2pixels. On other devices such as Android, ratios can be 1:2.5, 1:3 and other combinations.
+* The examples below are using Art.React notation. In pure Art.Engine: `new Element()`. In Art.React: `Element()`. In Art.React, Components and VirtualElements are Factories, not classes, so you don't need a 'new'.
+
 ### TODO
 
 This page needs diagrams! But the basics are here.
@@ -21,35 +26,37 @@ This page needs diagrams! But the basics are here.
 ```coffeescript
 # elements with location: 0 and size == parent.size
 # (these are the default values for location and size)
-new Element
-new Element size: ps: 1
-new Element location: 0, size: ps: 1
-new Element size: ww: 1, hh: 1
-new Element
+Element
+Element size: ps: 1
+Element location: 0, size: ps: 1
+Element size: ww: 1, hh: 1
+Element
   location: x: 0, y: 0
   size: ww: 1, hh: 1
 
 # element centered within their parent's area and width == height == 250
-new Element
+Element
   axis: "centerCenter"
   location: ps: .5
   size: 250
-new Element
+
+Element
   axis: "centerCenter"
   layout: xw: .5, yh: .5
   size: w: 250, h: 250
 
 # element with location: point(10, 20) and size: point(30, 40)
-new Element
+Element
   location: point 10, 20
   size:     point 30, 40
-new Element
+
+Element
   location: x: 10, y: 20
   size:     w: 30, y: 40
 
 # element which resizes with children
-new Element size: cs: 1
-new Element size: wcw: 1, hch: 1
+Element size: cs: 1
+Element size: wcw: 1, hch: 1
 ```
 
 ## PointLayout: Legal Values for `location` and `size` properties
@@ -82,11 +89,11 @@ Element
 
 Ultimately, layout is an arbitrary function based on parentSize and childrenSize returning a point. To take full advantage of this power, you can use the functional forms above. 
 
-### Dynamic Layout: Streamlined
+### Dynamic Layout: Declarative
 
-However, most the time, element layout can be expressed more simply.
+However, most the time, element layout can be expressed more simply using the Declarative forms:
 
-#### currentLocation.x layout (units == 'points')
+#### currentLocation.x layout
 ```coffeescript
 # layout.x is a function
 Element
@@ -104,7 +111,7 @@ Element
 # a, b, c, d are numbers [default = 0]
 ```
 
-currentLocation.y layout (units == 'points')
+#### currentLocation.y layout
 ```coffeescript
 # layout.y is a function
 Element
@@ -122,7 +129,7 @@ Element
 # a, b, c, d are numbers [default = 0]
 ```
 
-currentSize.width layout (units == 'points')
+#### currentSize.width layout
 ```coffeescript
 # layout.w is a function
 Element
@@ -142,7 +149,7 @@ Element
 # a, b, c, d, e, f all default to 0
 ```
 
-currentSize.height layout (units == 'points')
+#### currentSize.height layout
 ```coffeescript
 # layout.h is a function
 Element
@@ -162,7 +169,7 @@ Element
 # a, b, c, d, e, f all default to 0
 ```
 
-Aliases
+#### Aliases
 ```coffeescript
 x: a, w: a, width:  a
 y: b, h: b, height: b
@@ -174,7 +181,7 @@ wcw: e, widthChildrenWidth:   e
 hch: e, heightChildrenHeight: e
 ```
 
-Rarely used
+#### Cross-Factors (Rarely used)
 ```coffeescript
 xh: c, xph: c, wh: c, wph: c  # + layout.xh * parentSize.height
 yw: d, ypw: d, hw: d, hpw: d  # + layout.yw * parentSize.width
