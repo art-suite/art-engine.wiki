@@ -181,13 +181,22 @@ wcw: e, widthChildrenWidth:   e
 hch: e, heightChildrenHeight: e
 ```
 
-#### Cross-Factors (Rarely used)
+#### Cross-Factors & their Aliases (Rarely used)
 ```coffeescript
 xh: c, xph: c, wh: c, wph: c  # + layout.xh * parentSize.height
 yw: d, ypw: d, hw: d, hpw: d  # + layout.yw * parentSize.width
 
 wch: e                        # + layout.xch * childrenSize.height
 hcw: e                        # + layout.ycw * childrenSize.width
+```
+
+#### max
+The `max` option allows you to set a maximum x/width or y/height or both. Max can be any legal layout value listed above. Bellow is a common example setting an upper bound on the width of a TextElement to the width of its parent.
+
+TODO: more detailed example
+
+```coffeescript
+TextElement text: someLongText, size: cs: 1, max: ww: 1
 ```
 ### childrenLayout and inFlow Properties
 
