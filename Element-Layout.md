@@ -167,11 +167,11 @@ Aliases
 x: a, w: a, width:  a
 y: b, h: b, height: b
 
-xw: c, xpw: c, ww: c, wpw: c
-yh: d, yph: d, hh: d, hph: d
+xw: c, xpw: c, ww: c, wpw: c, xParentWidth:  c, widthParentWidth:   c
+yh: d, yph: d, hh: d, hph: d, yParentHeight: c, heightParentHeight: c
 
-xcw: e, wcw: e
-ych: e, hch: e
+wcw: e, widthChildrenWidth:   e
+hch: e, heightChildrenHeight: e
 ```
 
 Rarely used
