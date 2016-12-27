@@ -85,7 +85,7 @@ Note, this is the least efficient option UNLESS the function directly returns pa
 
 #### Dynamic Layout expressed as an options object
 
-Location X-Layout
+currentLocation.x layout (units == 'points')
 ```coffeescript
 # layout.x is a function
 Element
@@ -103,20 +103,22 @@ Element
 # a, b, c, d are numbers [default = 0]
 ```
 
-Location Y-Layout
+currentLocation.y layout (units == 'points')
 ```coffeescript
-# layoutY = y(parentSize, childrenSize) if isFunction y
-y:      (parentSize, childrenSize) -> Number
+# layout.y is a function
+Element
+  location:           # currentLocation.y = layout.y parentSize
+    y:      (parentSize) -> Number
 
-# otherwise, layoutY is the sum of:
-y:      a         # a
-yph:    b         # b * parentSize.height
-ych:    c         # c * childrenSize.height
-plus:   d         # d
-ps:     e         # e * parentSize.height
-cs:     f         # f * childrenSize.height
+# layout.y is not a function
+Element
+  location:           # currentLocation.y = 
+    y:      a         #   layout.y
+    yh:     b         #   + layout.yh * parentSize.height
+    plus:   c         #   + layout.plus
+    ps:     d         #   + layout.ps * parentSize.height
 
-# a, b, c, d, e, f all default to 0
+# a, b, c, d are numbers [default = 0]
 ```
 
 Size Width-Layout
