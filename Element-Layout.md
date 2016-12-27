@@ -75,7 +75,8 @@ size: "1, 2"        # x = 1, y = 2
 #### Dynamic Layout as a Function
 
 ```coffeescript
-size: (parentSize, childrenSize) -> Point or Number
+Element
+  size: (parentSize, childrenSize) -> Point or Number
 ```
 
 Layout is an arbitrary function based on parentSize and childrenSize returning a point.
@@ -86,18 +87,20 @@ Note, this is the least efficient option UNLESS the function directly returns pa
 
 Location X-Layout
 ```coffeescript
-# if isFunction x then layoutX = x(parentSize, childrenSize) 
-x:      (parentSize, childrenSize) -> Number
+# if isFunction layout.x then 
+Element
+  location: # currentLocation.x = layout.x parentSize, childrenSize
+    x:      (parentSize) -> Number
 
-# else layoutX = 
-x:      a         # a
-xpw:    b         # + b * parentSize.width
-xcw:    c         # + c * childrenSize.width
-plus:   d         # + d
-ps:     e         # + e * parentSize.width
-cs:     f         # + f * childrenSize.width
+# else currentLocation.x = 
+Element
+  location:           # currentLocation.x = 
+    x:      a         #   layout.x
+    xw:     b         #   + layout.xw * parentSize.width
+    plus:   c         #   + layout.plus
+    ps:     d         #   + layout.ps * parentSize.width
 
-# a, b, c, d, e, f all default to 0
+# a, b, c, d are numbers [default = 0]
 ```
 
 Location Y-Layout
