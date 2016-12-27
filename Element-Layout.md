@@ -179,8 +179,8 @@ Rarely used
 xh: c, xph: c, wh: c, wph: c  # + layout.xh * parentSize.height
 yw: d, ypw: d, hw: d, hpw: d  # + layout.yw * parentSize.width
 
-xch: e, wch: e                # + layout.xch * childrenSize.height
-ycw: e, hcw: e                # + layout.ycw * childrenSize.width
+wch: e                        # + layout.xch * childrenSize.height
+hcw: e                        # + layout.ycw * childrenSize.width
 ```
 ### childrenLayout and inFlow Properties
 
