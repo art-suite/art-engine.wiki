@@ -76,7 +76,8 @@ size: "1, 2"        # x = 1, y = 2
 
 ```coffeescript
 Element
-  size: (parentSize, childrenSize) -> Point or Number
+  location: (parentSize)               -> Point or Number
+  size:     (parentSize, childrenSize) -> Point or Number
 ```
 
 Layout is an arbitrary function based on parentSize and childrenSize returning a point.
