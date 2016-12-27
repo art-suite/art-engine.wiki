@@ -52,7 +52,7 @@ new Element size: cs: 1
 new Element size: wcw: 1, hch: 1
 ```
 
-### PointLayout: Legal Values for `location` and `size` properties
+## PointLayout: Legal Values for `location` and `size` properties
 
 Size and Location are both PointLayout properties. This means they generate both `x` and `y` values. They can be initialized as a:
 
@@ -60,19 +60,19 @@ Size and Location are both PointLayout properties. This means they generate both
 * dynamic layout expressed as an aribtrary function of parent-size and children-size
 * dynamic layout expressed as a set of options
 
-#### Constant Layout Examples
+### Constant Layout: Points and Numbers
 
 Constant layout values can be anything that is not a function or an object that is legal for an Atomic.Point constructor:
 
 ```coffeescript
-size: 123           # x = y = 123
-size: point 1, 2    # x = 1, y = 2
-size: [1, 2]        # x = 1, y = 2
-size: "centerRight" # x = 1, y = .5 (named point)
-size: "1, 2"        # x = 1, y = 2
+Element size: 123           # x = y = 123
+Element size: point 1, 2    # x = 1, y = 2
+Element size: [1, 2]        # x = 1, y = 2
+Element size: "centerRight" # x = 1, y = .5 (named point)
+Element size: "1, 2"        # x = 1, y = 2
 ```
 
-#### Dynamic Layout as a Function
+### Dynamic Layout: Functions
 
 ```coffeescript
 Element
@@ -80,13 +80,13 @@ Element
   size:     (parentSize, childrenSize) -> Point or Number
 ```
 
-Layout is an arbitrary function based on parentSize and childrenSize returning a point.
+Ultimately, layout is an arbitrary function based on parentSize and childrenSize returning a point. To take full advantage of this power, you can use the functional forms above. 
 
-Note, this is the least efficient option UNLESS the function directly returns parentSize or childrenSize. Why? The function must return a new point every time it is called. The performance hit is small, but may matter for complex UI. The more efficient way to implement the layout functions is to specify the `x:` and `y:` layout functions separately as illustrated below. All the other 'preset' layout options below generate x and y layout functions.
+### Dynamic Layout: Streamlined
 
-#### Dynamic Layout expressed as an options object
+However, most the time, element layout can be expressed more simply.
 
-currentLocation.x layout (units == 'points')
+#### currentLocation.x layout (units == 'points')
 ```coffeescript
 # layout.x is a function
 Element
