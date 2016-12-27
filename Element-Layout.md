@@ -150,14 +150,14 @@ cs:     f         # f * childrenSize.height
 
 Aliases
 ```coffeescript
-x, w, width    
-y, h, height
+x: a, w: a, width:  a
+y: b, h: b, height: b
 
-xw, xpw, ww, wpw
-yh, yph, hh, hph
+xw: c, xpw: c, ww: c, wpw: c
+yh: d, yph: d, hh: d, hph: d
 
-xcw, wcw
-ycw, hch
+xcw: e, wcw: e
+ycw: e, hch: e
 ```
 ### childrenLayout and inFlow Properties
 
