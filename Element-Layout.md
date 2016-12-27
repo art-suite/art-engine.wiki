@@ -125,12 +125,12 @@ Element
 currentSize.width layout (units == 'points')
 ```coffeescript
 Element
-  size:               # currentSize.y =
+  size:               # currentSize.width = size.w parentSize, childrenSize
     w:      (parentSize, childrenSize) -> Number
 
 # otherwise, layoutWidth is the sum of:
 Element
-  size:               # currentSize.y =
+  size:               # currentSize.width =
     w:      a         # layout.w
     ww:     b         # + layout.ww * parentSize.width
     wcw:    c         # + layout.wcw * childrenSize.width
@@ -144,12 +144,12 @@ Element
 currentSize.height layout (units == 'points')
 ```coffeescript
 Element
-  size:               # currentSize.y =
+  size:               # currentSize.height = size.h parentSize, childrenSize
     h:      (parentSize, childrenSize) -> Number
 
 # otherwise, layoutWidth is the sum of:
 Element
-  size:               # currentSize.y =
+  size:               # currentSize.height =
     h:      a         # layout.h
     hh:     b         # + layout.hh * parentSize.height
     hch:    c         # + layout.hch * childrenSize.height
