@@ -19,31 +19,31 @@ This page needs diagrams! But the basics are here.
 ### Layout Property Examples
 
 ```coffeescript
-# elements with location: 0 and size == parent.size 
+# elements with location: 0 and size == parent.size
 # (these are the default values for location and size)
-new Element 
+new Element
 new Element size: ps: 1
 new Element location: 0, size: ps: 1
 new Element size: ww: 1, hh: 1
-new Element 
+new Element
   location: x: 0, y: 0
   size: ww: 1, hh: 1
 
 # element centered within their parent's area and width == height == 250
-new Element 
+new Element
   axis: "centerCenter"
   location: ps: .5
   size: 250
-new Element 
+new Element
   axis: "centerCenter"
   layout: xw: .5, yh: .5
   size: w: 250, h: 250
 
 # element with location: point(10, 20) and size: point(30, 40)
-new Element 
+new Element
   location: point 10, 20
   size:     point 30, 40
-new Element 
+new Element
   location: x: 10, y: 20
   size:     w: 30, y: 40
 
@@ -68,7 +68,7 @@ Constant layout values can be anything that is not a function or an object that 
 size: 123           # x = y = 123
 size: point 1, 2    # x = 1, y = 2
 size: [1, 2]        # x = 1, y = 2
-size: "centerRight" # x = 1, y = .5 (named point) 
+size: "centerRight" # x = 1, y = .5 (named point)
 size: "1, 2"        # x = 1, y = 2
 ```
 
@@ -94,7 +94,7 @@ Element
 
 # layout.x is not a function
 Element
-  location:           # currentLocation.x = 
+  location:           # currentLocation.x =
     x:      a         #   layout.x
     xw:     b         #   + layout.xw * parentSize.width
     plus:   c         #   + layout.plus
@@ -112,7 +112,7 @@ Element
 
 # layout.y is not a function
 Element
-  location:           # currentLocation.y = 
+  location:           # currentLocation.y =
     y:      a         #   layout.y
     yh:     b         #   + layout.yh * parentSize.height
     plus:   c         #   + layout.plus
@@ -121,37 +121,43 @@ Element
 # a, b, c, d are numbers [default = 0]
 ```
 
-Size Width-Layout
+currentSize.width layout (units == 'points')
 ```coffeescript
-# layoutWidth = w(parentSize, childrenSize) if isFunction x
-w:      (parentSize, childrenSize) -> Number
+Element
+  size:               # currentSize.y =
+    w:      (parentSize, childrenSize) -> Number
 
 # otherwise, layoutWidth is the sum of:
-w:      a         # a
-wpw:    b         # b * parentSize.width
-wcw:    c         # c * childrenSize.width
-plus:   d         # d
-ps:     e         # e * parentSize.width
-cs:     f         # f * childrenSize.width
+Element
+  size:               # currentSize.y =
+    w:      a         # layout.w
+    ww:     b         # + layout.ww * parentSize.width
+    wcw:    c         # + layout.wcw * childrenSize.width
+    plus:   d         # + layout.plus
+    ps:     e         # + layout.ps * parentSize.width
+    cs:     f         # + layout.cs * childrenSize.width
 
 # a, b, c, d, e, f all default to 0
 ```
 
-Size Height-Layout
+currentSize.height layout (units == 'points')
 ```coffeescript
-# layoutHeight = h(parentSize, childrenSize) if isFunction y
-h:      (parentSize, childrenSize) -> Number
+Element
+  size:               # currentSize.y =
+    h:      (parentSize, childrenSize) -> Number
 
-# otherwise, layoutHeight is the sum of:
-h:      a         # a
-hph:    b         # b * parentSize.height
-hch:    c         # c * childrenSize.height
-plus:   d         # d
-ps:     e         # e * parentSize.height
-cs:     f         # f * childrenSize.height
+# otherwise, layoutWidth is the sum of:
+Element
+  size:               # currentSize.y =
+    h:      a         # layout.h
+    hh:     b         # + layout.hh * parentSize.height
+    hch:    c         # + layout.hch * childrenSize.height
+    plus:   d         # + layout.plus
+    ps:     e         # + layout.ps * parentSize.height
+    cs:     f         # + layout.cs * childrenSize.height
 
 # a, b, c, d, e, f all default to 0
-```
+
 
 Aliases
 ```coffeescript
@@ -162,7 +168,16 @@ xw: c, xpw: c, ww: c, wpw: c
 yh: d, yph: d, hh: d, hph: d
 
 xcw: e, wcw: e
-ycw: e, hch: e
+ych: e, hch: e
+```
+
+Rarely used
+```coffeescript
+xh: c, xph: c, wh: c, wph: c
+yw: d, ypw: d, hw: d, hpw: d
+
+xch: e, wch: e
+ycw: e, hcw: e
 ```
 ### childrenLayout and inFlow Properties
 
