@@ -85,7 +85,7 @@ Note, this is the least efficient option UNLESS the function directly returns ps
 #### Dynamic Layout expressed as an options object
 
 ```coffeescript
-# layoutX = x if isFunction x
+# layoutX = x(parentSize, childrenSize) if isFunction x
 x:      (parentSize, childrenSize) -> Number
 
 # otherwise, layoutX is the sum of:
@@ -100,13 +100,43 @@ cs:     f         # f * childrenSize.width
 ```
 
 ```coffeescript
-# layoutY = y if isFunction y
+# layoutY = y(parentSize, childrenSize) if isFunction y
 y:      (parentSize, childrenSize) -> Number
 
 # otherwise, layoutY is the sum of:
 y:      a         # a
 yph:    b         # b * parentSize.height
 ych:    c         # c * childrenSize.height
+plus:   d         # d
+ps:     e         # e * parentSize.height
+cs:     f         # f * childrenSize.height
+
+# a, b, c, d, e, f all default to 0
+```
+
+```coffeescript
+# layoutWidth = w(parentSize, childrenSize) if isFunction x
+w:      (parentSize, childrenSize) -> Number
+
+# otherwise, layoutWidth is the sum of:
+w:      a         # a
+wpw:    b         # b * parentSize.width
+wcw:    c         # c * childrenSize.width
+plus:   d         # d
+ps:     e         # e * parentSize.width
+cs:     f         # f * childrenSize.width
+
+# a, b, c, d, e, f all default to 0
+```
+
+```coffeescript
+# layoutHeight = h(parentSize, childrenSize) if isFunction y
+h:      (parentSize, childrenSize) -> Number
+
+# otherwise, layoutHeight is the sum of:
+h:      a         # a
+hph:    b         # b * parentSize.height
+hch:    c         # c * childrenSize.height
 plus:   d         # d
 ps:     e         # e * parentSize.height
 cs:     f         # f * childrenSize.height
@@ -125,7 +155,6 @@ yh, yph, hh, hph
 xcw, wcw
 ycw, hch
 ```
-
 ### childrenLayout and inFlow Properties
 
 In addition to the **layout** property, there are two other important layout-related properties:
