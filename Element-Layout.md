@@ -87,12 +87,12 @@ Note, this is the least efficient option UNLESS the function directly returns pa
 
 Location X-Layout
 ```coffeescript
-# if isFunction layout.x then 
+# layout.x is a function
 Element
-  location: # currentLocation.x = layout.x parentSize, childrenSize
+  location:           # currentLocation.x = layout.x parentSize
     x:      (parentSize) -> Number
 
-# else currentLocation.x = 
+# layout.x is not a function
 Element
   location:           # currentLocation.x = 
     x:      a         #   layout.x
