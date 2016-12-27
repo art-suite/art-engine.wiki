@@ -86,16 +86,16 @@ Note, this is the least efficient option UNLESS the function directly returns pa
 
 Location X-Layout
 ```coffeescript
-# layoutX = x(parentSize, childrenSize) if isFunction x
+# if isFunction x then layoutX = x(parentSize, childrenSize) 
 x:      (parentSize, childrenSize) -> Number
 
-# otherwise, layoutX is the sum of:
+# else layoutX = 
 x:      a         # a
-xpw:    b         # b * parentSize.width
-xcw:    c         # c * childrenSize.width
-plus:   d         # d
-ps:     e         # e * parentSize.width
-cs:     f         # f * childrenSize.width
+xpw:    b         # + b * parentSize.width
+xcw:    c         # + c * childrenSize.width
+plus:   d         # + d
+ps:     e         # + e * parentSize.width
+cs:     f         # + f * childrenSize.width
 
 # a, b, c, d, e, f all default to 0
 ```
