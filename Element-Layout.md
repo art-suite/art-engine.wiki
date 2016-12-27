@@ -209,8 +209,20 @@ If an element's **childrenLayout** is set to one of the **"flow"** options then 
 
 Children with **inFlow** == false are laid out the same regardless if the parent element's **childrenLayout** is "flow" or not.
 
-### To Cover:
+### margin and padding
 
-Some more props that effect layout:
-* margin
-* padding
+* margin - only effects layout if the parent element has childrenLayout set. Margin guarantees at least the specified number of pts between this Element and any other Elements.
+* padding - padding only effects the layout of children. Children elements of a parent with padding see a smaller parent layout area.
+
+Margin and padding be any value an Art.Atomic.Perimeter object accepts or functions taking (parentSize, childrenSize) and returning any value Art.Atomic.Perimeter accepts 
+
+```coffeescript
+Element
+  padding: 
+    h: a, horizontal: a # set left and right
+    v: b, vertical:   b # set top and bottom
+    l: c, left:       c
+    r: d, right:      d
+    t: e, top:        e
+    b: f, bottom:     f
+```
